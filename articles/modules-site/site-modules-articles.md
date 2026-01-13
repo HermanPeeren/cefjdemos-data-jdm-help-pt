@@ -4,11 +4,11 @@
 
 O módulo **Artigos** exibe uma lista de artigos. Ele é destinado a substituir cinco outros módulos de artigos:
 
-* [Módulos: Artigos - Arquivados](jdocmanual?article=help/modules/site-modules-articles-archived).
-* [Módulos: Artigos - Categoria](jdocmanual?article=help/modules/site-modules-articles-category).
-* [Módulos: Artigos - Últimos](jdocmanual?article=help/modules/site-modules-articles-latest).
-* [Módulos: Artigos - Mais Lidos](jdocmanual?article=help/modules/site-modules-articles-most-read).
-* [Módulos: Artigos - Flash de Notícias](jdocmanual?article=help/modules/site-modules-articles-newsflash).
+* [Módulos: Artigos - Arquivados](jdocmanual?article=help/modules-site/site-modules-articles-archived).
+* [Módulos: Artigos - Categoria](jdocmanual?article=help/modules-site/site-modules-articles-category).
+* [Módulos: Artigos - Últimos](jdocmanual?article=help/modules-site/site-modules-articles-latest).
+* [Módulos: Artigos - Mais Lidos](jdocmanual?article=help/modules-site/site-modules-articles-most-read).
+* [Módulos: Artigos - Flash de Notícias](jdocmanual?article=help/modules-site/site-modules-articles-newsflash).
 
 As opções do módulo **Artigos** são configuradas principalmente através de quatro abas:
 
