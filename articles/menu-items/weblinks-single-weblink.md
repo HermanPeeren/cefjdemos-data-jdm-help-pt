@@ -32,7 +32,7 @@ Para editar um item de menu **Link Único** existente:
 
 ## Captura de tela
 
-![Item de menu links da web enviar um link da web](../../../pt/images/menu-items/weblinks-single-weblink-details-tab.png)
+![Item de menu links da web enviar um link da web](../../../pt/images/menu-items/weblinks-single-weblink/01-weblinks-single-weblink-details-tab.png)
 
 Todos os campos de entrada do formulário estão cobertos em *Elementos Comuns*.
 

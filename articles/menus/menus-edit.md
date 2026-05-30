@@ -19,7 +19,7 @@ Alguns aspectos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![menus edit details tab](../../../pt/images/menus/menus-edit-menu-details-tab.png)
+![menus edit details tab](../../../pt/images/menus/menus-edit/01-menus-edit-menu-details-tab.png)
 
 ## Campos do Formulário
 

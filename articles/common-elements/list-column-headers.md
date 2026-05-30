@@ -8,15 +8,15 @@ Os Cabeçalhos de Colunas aparecem nas vistas de lista para indicar a natureza d
 
 ### Cabeçalhos de Colunas da Lista de Artigos
 
-![Cabeçalho de coluna da lista de artigos](../../../pt/images/common-elements/articles-list-column-header.png)
+![Cabeçalho de coluna da lista de artigos](../../../pt/images/common-elements/list-column-headers/01-articles-list-column-header.png)
 
 ### Cabeçalhos de Colunas da Lista de Categorias
 
-![Cabeçalho de coluna da lista de categorias](../../../pt/images/common-elements/categories-list-column-header.png)
+![Cabeçalho de coluna da lista de categorias](../../../pt/images/common-elements/list-column-headers/02-categories-list-column-header.png)
 
 ### Cabeçalhos de Colunas da Lista de Usuários
 
-![Cabeçalho de coluna da lista de usuários](../../../pt/images/common-elements/users-list-column-header.png)
+![Cabeçalho de coluna da lista de usuários](../../../pt/images/common-elements/list-column-headers/03-users-list-column-header.png)
 
 ## Ordenar por Coluna
 

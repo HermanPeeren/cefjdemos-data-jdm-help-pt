@@ -8,7 +8,7 @@ Por exemplo, itens enviados para a lixeira normalmente não são exibidos por pa
 
 ## Opções de Filtro da Lista de Artigos¶
 
-![Lista de artigos](../../../pt/images/common-elements/articles-list-filter-options.png)
+![Lista de artigos](../../../pt/images/common-elements/list-filters/01-articles-list-filter-options.png)
 
 Para **mostrar** ou **ocultar** as Opções, selecione o botão **Opções de Filtro**. Observe
 que as Opções são sempre exibidas ao retornar a qualquer página em que uma Opção

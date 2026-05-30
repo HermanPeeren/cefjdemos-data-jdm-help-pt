@@ -25,7 +25,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![Ícones rápidos do módulo na aba módulo](../../../pt/images/modules-admin/modules-quick-icons-module-tab.png)
+![Ícones rápidos do módulo na aba módulo](../../../pt/images/modules-admin/admin-modules-quick-icons/01-modules-quick-icons-module-tab.png)
 
 ## Campos do Formulário
 

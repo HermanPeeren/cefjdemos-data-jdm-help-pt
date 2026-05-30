@@ -27,7 +27,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![módulo de imagem aleatória](../../../pt/images/modules-site/modules-random-image-module-tab.png)
+![módulo de imagem aleatória](../../../pt/images/modules-site/site-modules-random-image/01-modules-random-image-module-tab.png)
 
 ## Campos do Formulário
 

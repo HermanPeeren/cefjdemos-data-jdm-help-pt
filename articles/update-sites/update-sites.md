@@ -20,7 +20,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![atualizar lista de sites](../../../pt/images/update-sites/update-sites-list.png)
+![atualizar lista de sites](../../../pt/images/update-sites/update-sites/01-update-sites-list.png)
 
 *Traduzido por openai.com*  
 

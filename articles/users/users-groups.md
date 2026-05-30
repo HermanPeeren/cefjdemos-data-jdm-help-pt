@@ -25,7 +25,7 @@ Alguns elementos desta página são cobertos em artigos de Ajuda separados:
 
 ## Captura de tela
 
-![grupos de usuários](../../../pt/images/users/users-groups-list.png)
+![grupos de usuários](../../../pt/images/users/users-groups/01-users-groups-list.png)
 
 ## Dicas
 

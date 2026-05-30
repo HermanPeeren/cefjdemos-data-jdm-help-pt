@@ -26,7 +26,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de tela
 
-![guia do módulo de estatísticas](../../../pt/images/modules-site/modules-statistics-module-tab.png)
+![guia do módulo de estatísticas](../../../pt/images/modules-site/site-modules-statistics/01-modules-statistics-module-tab.png)
 
 ## Campos do Formulário
 

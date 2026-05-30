@@ -22,7 +22,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![guia de edição de categoria de links da web](../../../pt/images/weblinks/web-links-edit-category-category-tab.png)
+![guia de edição de categoria de links da web](../../../pt/images/weblinks/weblinks-categories-edit/01-web-links-edit-category-category-tab.png)
 
 ## Campos de Formulário
 

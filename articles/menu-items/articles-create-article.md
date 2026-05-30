@@ -33,7 +33,7 @@ Para editar um Item de Menu:
 
 ## Captura de Tela
 
-![Item de Menu Artigos Criar Aba de Detalhes do Artigo](../../../pt/images/menu-items/articles-create-article-details-tab.png)
+![Item de Menu Artigos Criar Aba de Detalhes do Artigo](../../../pt/images/menu-items/articles-create-article/01-articles-create-article-details-tab.png)
 
 ## Campos do Formulário
 
@@ -60,7 +60,7 @@ Para editar um Item de Menu:
 
 ### Opções
 
-![Aba de detalhes dos artigos do item de menu Criar Artigo](../../../pt/images/menu-items/articles-create-article-options-tab.png)
+![Aba de detalhes dos artigos do item de menu Criar Artigo](../../../pt/images/menu-items/articles-create-article/02-articles-create-article-options-tab.png)
 
 - **Categoria Específica**
   - *Sim* Os artigos serão atribuídos à categoria especificada. O usuário
@@ -78,7 +78,7 @@ Para editar um Item de Menu:
 
 Esta captura de tela mostra o template de Frontend do núcleo do Joomla, **Cassiopeia**, com todas as opções de Layout de Edição definidas como 'Ocultar'.
 
-![articles-create-article-frontend.png](../../../en/images/menu-items/articles-create-article-frontend.png)
+![articles-create-article-frontend.png](../../../en/images/menu-items/articles-create-article/03-articles-create-article-frontend.png)
 
 ## Dicas
 

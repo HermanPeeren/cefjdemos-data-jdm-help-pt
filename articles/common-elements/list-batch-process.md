@@ -6,7 +6,7 @@ Muitas das páginas do Administrador do Joomla são listas de itens. As mais con
 
 As operações que podem ser realizadas variam conforme a lista. A captura de tela a seguir mostra o diálogo de lote para Artigos:
 
-![Captura de tela do lote da lista de artigos](../../../pt/images/common-elements/articles-list-batch.png)
+![Captura de tela do lote da lista de artigos](../../../pt/images/common-elements/list-batch-process/01-articles-list-batch.png)
 
 ## Exemplo: Como Processar em Lote um grupo de artigos:
 

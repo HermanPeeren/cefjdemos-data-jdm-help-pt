@@ -25,7 +25,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![módulos exemplo dados módulo aba](../../../pt/images/modules-admin/modules-sample-data-module-tab.png)
+![módulos exemplo dados módulo aba](../../../pt/images/modules-admin/admin-modules-sample-data/01-modules-sample-data-module-tab.png)
 
 ## Campos do Formulário
 

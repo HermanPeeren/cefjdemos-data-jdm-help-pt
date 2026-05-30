@@ -14,7 +14,7 @@ Selecione o botão **Versões** na Barra de Ferramentas de uma página de ediç�
 
 ## Captura de Tela
 
-![Popup do histórico de versões](../../../pt/images/common-elements/articles-edit-versions.png)
+![Popup do histórico de versões](../../../pt/images/common-elements/edit-version-history/01-articles-edit-versions.png)
 
 ## Cabeçalhos de Colunas
 

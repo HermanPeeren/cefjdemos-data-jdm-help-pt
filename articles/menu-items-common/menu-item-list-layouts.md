@@ -15,7 +15,7 @@ Os parâmetros de layout da lista variam de componente para componente. Os exemp
 
 ### Layout da Lista de Categoria de Artigos
 
-![Tipo de Item de Menu Categoria de Artigos - aba layouts de lista](../../../pt/images/menu-items/articles-category-list-list-layouts-tab.png)
+![Tipo de Item de Menu Categoria de Artigos - aba layouts de lista](../../../pt/images/menu-items/menu-item-list-layouts/01-articles-category-list-list-layouts-tab.png)
 
 - **Exibir Seleção** Exibir ou ocultar o controle Exibir \# que permite ao usuário selecionar o número de artigos a serem exibidos.
 - **Campo de Filtro** Exibir ou ocultar um campo de texto no Frontend onde um usuário pode filtrar os artigos.
@@ -69,7 +69,7 @@ Os parâmetros de layout da lista variam de componente para componente. Os exemp
 
 ### Layout da Lista de Contatos em Destaque
 
-![Aba layouts de lista de itens de menu Contatos em Destaque](../../../pt/images/menu-items/contacts-featured-contacts-list-layouts-tab.png)
+![Aba layouts de lista de itens de menu Contatos em Destaque](../../../pt/images/menu-items/menu-item-list-layouts/02-contacts-featured-contacts-list-layouts-tab.png)
 
 - **Campo de Filtro** Exibir ou ocultar o filtro de lista.
 - **Exibir Seleção** Exibir ou ocultar o número de itens a serem exibidos na lista.
@@ -93,7 +93,7 @@ Os parâmetros de layout da lista variam de componente para componente. Os exemp
 
 ### Layouts de Lista de Feed de Notícias
 
-![Aba layouts de lista de todas as categorias de Feed de Notícias item de menu](../../../pt/images/menu-items/news-feeds-list-all-categories-tree-list-layouts-tab.png)
+![Aba layouts de lista de todas as categorias de Feed de Notícias item de menu](../../../pt/images/menu-items/menu-item-list-layouts/03-news-feeds-list-all-categories-tree-list-layouts-tab.png)
 
 - **Campo de Filtro** Exibir ou ocultar um campo de Filtro para a lista.
 - **Exibir Seleção** Exibir ou ocultar o controle Exibir \# que permite ao usuário selecionar o número de itens a serem exibidos na lista.
@@ -110,7 +110,7 @@ Os parâmetros de layout da lista variam de componente para componente. Os exemp
 
 ### Layouts de Lista de Tags
 
-![Lista Compacta de Aba detalhes de Itens Tagueados](../../../pt/images/menu-items/tags-compact-list-of-tagged-items-list-layouts-tab.png)
+![Lista Compacta de Aba detalhes de Itens Tagueados](../../../pt/images/menu-items/menu-item-list-layouts/04-tags-compact-list-of-tagged-items-list-layouts-tab.png)
 
 - **Imagem do Item** Exibir ou ocultar a imagem para cada item.
 - **Descrição do Item** Exibir ou ocultar a descrição para cada item na lista. O comprimento pode ser limitado usando a opção de Caracteres Máximos.

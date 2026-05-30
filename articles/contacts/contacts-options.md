@@ -19,7 +19,7 @@ Alguns aspectos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![Captura de tela das opções de contatos](../../../pt/images/contacts/contacts-options-contact-tab.png)
+![Captura de tela das opções de contatos](../../../pt/images/contacts/contacts-options/01-contacts-options-contact-tab.png)
 
 ## Campos de Formulário
 
@@ -68,7 +68,7 @@ Essas configurações se aplicam a um único contato, a menos que sejam alterada
 
 ### Aba Ícones
 
-![Aba ícones de opções de contatos](../../../pt/images/contacts/contacts-options-icons-tab.png)
+![Aba ícones de opções de contatos](../../../pt/images/contacts/contacts-options/02-contacts-options-icons-tab.png)
 
 Essas configurações se aplicam a um único contato, a menos que sejam alteradas para um item de menu ou contato específico.
 
@@ -84,7 +84,7 @@ Essas configurações se aplicam a um único contato, a menos que sejam alterada
 
 As Opções de Categoria controlam como os contatos serão exibidos quando você navegar até uma Categoria para visualizar seus contatos.
 
-![Aba categoria de opções de contatos](../../../pt/images/contacts/contacts-options-category-tab.png)
+![Aba categoria de opções de contatos](../../../pt/images/contacts/contacts-options/03-contacts-options-category-tab.png)
 
 - **Escolher um Layout** (Blog/Lista/definido pelo usuário). Isso permite que você selecione o layout padrão a ser exibido quando clicar em um link de Categoria. Se você criar um layout alternativo para um layout de categoria, poderá selecionar esse como padrão.
 - **Título da Categoria** Mostrar ou ocultar o título da categoria.
@@ -100,13 +100,13 @@ As Opções de Categoria controlam como os contatos serão exibidos quando você
 
 Essas configurações se aplicam às Opções de Categorias de Contatos, a menos que sejam alteradas para um item de menu específico.
 
-![Aba categorias de opções de contatos](../../../pt/images/contacts/contacts-options-categories-tab.png)
+![Aba categorias de opções de contatos](../../../pt/images/contacts/contacts-options/04-contacts-options-categories-tab.png)
 
 ### Aba Layouts de Lista
 
 Essas configurações se aplicam às Opções de Lista de Contatos, a menos que sejam alteradas para um item de menu específico.
 
-![Aba layouts de lista de opções de contatos](../../../pt/images/contacts/contacts-options-list-layouts-tab.png)
+![Aba layouts de lista de opções de contatos](../../../pt/images/contacts/contacts-options/05-contacts-options-list-layouts-tab.png)
 
 - **Filtro de Campo** O Filtro de Campo cria um campo de texto onde um usuário pode inserir um campo a ser usado para filtrar os artigos mostrados na lista. As opções possíveis para isso (no item de menu de back-end) são mostradas abaixo.
     - *Ocultar* Não mostrar um campo de filtro.
@@ -136,7 +136,7 @@ Essas configurações se aplicam às Opções de Lista de Contatos, a menos que 
 
 Essas configurações se aplicam a um único contato, a menos que sejam alteradas para um item de menu ou contato específico.
 
-![Aba formulário de opções de contatos](../../../pt/images/contacts/contacts-options-form-tab.png)
+![Aba formulário de opções de contatos](../../../pt/images/contacts/contacts-options/06-contacts-options-form-tab.png)
 
 - **Permitir Captcha no Contato** Use Padrão ou Nenhum Selecionado. Selecione o plugin de captcha que será usado no formulário de contato. Captcha é o nome de uma técnica para evitar registros de usuários de spam, exigindo que o usuário digite caracteres de uma imagem distorcida ou marque *Eu não sou um robô*. Pode ser necessário inserir mais informações para seu plugin Captcha no Gerenciador de Plugins.
 - **Formulário de Contato** Mostrar ou ocultar formulário de contato.

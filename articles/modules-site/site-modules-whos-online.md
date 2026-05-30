@@ -27,7 +27,7 @@ Alguns elementos desta página estão cobertos em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![guia do módulo quem está online](../../../pt/images/modules-site/modules-whos-online-module-tab.png)
+![guia do módulo quem está online](../../../pt/images/modules-site/site-modules-whos-online/01-modules-whos-online-module-tab.png)
 
 ## Campos do Formulário
 

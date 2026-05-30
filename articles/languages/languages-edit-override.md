@@ -22,7 +22,7 @@ Alguns aspectos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![Substituir Edição de Idiomas](../../../pt/images/languages/languages-edit-override.png)
+![Substituir Edição de Idiomas](../../../pt/images/languages/languages-edit-override/01-languages-edit-override.png)
 
 ## Campos de Formulário
 

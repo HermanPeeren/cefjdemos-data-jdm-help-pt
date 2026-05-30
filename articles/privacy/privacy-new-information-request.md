@@ -17,7 +17,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![nova solicitação de informações de privacidade](../../../pt/images/privacy/privacy-new-information-request.png)
+![nova solicitação de informações de privacidade](../../../pt/images/privacy/privacy-new-information-request/01-privacy-new-information-request.png)
 
 ## Campos do Formulário
 

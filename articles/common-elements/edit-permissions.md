@@ -13,13 +13,13 @@ Para mais informações detalhadas sobre Grupos de Usuários, Níveis de Acesso 
 Neste exemplo, os usuários do grupo Oddjob foram atribuídos à permissão Global
 para fazer login na interface do Administrador, mas nada mais.
 
-![Captura de Tela de Permissões](../../../pt/images/common-elements/global-configuration-permissions-tab.png)
+![Captura de Tela de Permissões](../../../pt/images/common-elements/edit-permissions/01-global-configuration-permissions-tab.png)
 
 ## Permissões de Configuração do Componente
 
 Para acessar um componente específico, as permissões devem ser definidas nas opções do componente. Neste exemplo, as opções do componente Media.
 
-![Captura de Tela do Media](../../../pt/images/common-elements/media-options-permissions-tab.png)
+![Captura de Tela do Media](../../../pt/images/common-elements/edit-permissions/02-media-options-permissions-tab.png)
 
 Você notará que este componente tem menos Ações disponíveis e o grupo Oddjob tem permissões suficientes apenas para realizar o trabalho.
 
@@ -41,11 +41,11 @@ Para alterar as permissões para este componente:
 Após o login, um usuário no grupo Oddjob verá quaisquer módulos do Painel Inicial
 que tenham o acesso **Especial** configurado e um item de link no Menu para o componente de Mídia.
 
-![Painel Inicial para Oddjob](../../../pt/images/common-elements/home-dashboard-for-oddjob.png)
+![Painel Inicial para Oddjob](../../../pt/images/common-elements/edit-permissions/03-home-dashboard-for-oddjob.png)
 
 E a tela de Mídia para o usuário Oddjob é como esperado:
 
-![Tela de Mídia para Oddjob](../../../pt/images/common-elements/media-screen-for-oddjob.png)
+![Tela de Mídia para Oddjob](../../../pt/images/common-elements/edit-permissions/04-media-screen-for-oddjob.png)
 
 *Traduzido por openai.com*  
 

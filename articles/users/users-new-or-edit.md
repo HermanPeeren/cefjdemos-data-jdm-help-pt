@@ -31,7 +31,7 @@ Para criar um novo usuário:
 
 ## Captura de Tela
 
-![editar detalhes do usuário](../../../pt/images/users/users-edit-account-details-tab.png)
+![editar detalhes do usuário](../../../pt/images/users/users-new-or-edit/01-users-edit-account-details-tab.png)
 
 ## Campos do Formulário
 
@@ -59,13 +59,13 @@ Para criar um novo usuário:
 
 ### Guia de Grupos de Usuários Atribuídos
 
-![guia de grupo de usuários atribuídos ao editar usuário](../../../pt/images/users/users-edit-assigned-user-groups-tab.png)
+![guia de grupo de usuários atribuídos ao editar usuário](../../../pt/images/users/users-new-or-edit/02-users-edit-assigned-user-groups-tab.png)
 
 O padrão é *Registrado*, mas pode ser alterado na página *Usuário: Opções*.
 
 ### Configurações Básicas
 
-![guia de configurações básicas ao editar usuário](../../../pt/images/users/users-edit-basic-settings-tab.png)
+![guia de configurações básicas ao editar usuário](../../../pt/images/users/users-new-or-edit/03-users-edit-basic-settings-tab.png)
 
 - **Estilo do Template do Backend** Selecione um estilo de template para a 
   interface administrativa do Backend. Isso afetará apenas este usuário.
@@ -81,7 +81,7 @@ O padrão é *Registrado*, mas pode ser alterado na página *Usuário: Opções*
 
 ### Configurações de Acessibilidade
 
-![guia de configurações de acessibilidade ao editar usuário](../../../pt/images/users/users-edit-accessibility-settings-tab.png)
+![guia de configurações de acessibilidade ao editar usuário](../../../pt/images/users/users-new-or-edit/04-users-edit-accessibility-settings-tab.png)
 
 - **Monocromático** Sim/Não
 - **Alto Contraste** Sim/Não
@@ -123,7 +123,7 @@ O token só é visível para a sua própria conta.
 
 ### Autenticação Multifator
 
-![guia de autenticação multifator ao editar usuário](../../../pt/images/users/users-edit-multi-factor-authentication-tab.png)
+![guia de autenticação multifator ao editar usuário](../../../pt/images/users/users-new-or-edit/05-users-edit-multi-factor-authentication-tab.png)
 
 Esta guia permite que você configure um ou mais métodos para permitir 
 acesso à sua conta após o login com Nome de Usuário e Senha. Está 

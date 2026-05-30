@@ -35,7 +35,7 @@ Para editar um item de menu existente de Lista de Contatos em uma Categoria:
 
 ## Captura de Tela
 
-![Menu Item Listar Contatos na aba de detalhes de uma Categoria](../../../pt/images/menu-items/contacts-list-contacts-in-a-category-details-tab.png)
+![Menu Item Listar Contatos na aba de detalhes de uma Categoria](../../../pt/images/menu-items/contacts-list-contacts-in-a-category/01-contacts-list-contacts-in-a-category-details-tab.png)
 
 ## Campos do Formulário
 
@@ -49,7 +49,7 @@ Para editar um item de menu existente de Lista de Contatos em uma Categoria:
 As Opções de Categoria controlam a maneira como as informações da categoria são exibidas
 no layout. O Layout da Lista de Categorias possui as seguintes Opções de Categoria, conforme mostrado abaixo.
 
-![Aba de categoria do item de menu lista de contatos em uma categoria](../../../pt/images/menu-items/contacts-list-contacts-in-a-category-category-tab.png)
+![Aba de categoria do item de menu lista de contatos em uma categoria](../../../pt/images/menu-items/contacts-list-contacts-in-a-category/02-contacts-list-contacts-in-a-category-category-tab.png)
 
 - **Título da Categoria** Mostrar ou ocultar o Título da Categoria que
   aparecerá como um subtítulo na página. O subtítulo geralmente
@@ -69,7 +69,7 @@ no layout. O Layout da Lista de Categorias possui as seguintes Opções de Categ
 ### Aba de Exibição de Contato
 
 Os campos de Exibição de Contato controlam a aparência do layout da lista.
-![Aba de exibição de contato do item de menu lista de contatos em uma categoria](../../../pt/images/menu-items/contacts-featured-contacts-form-tab.png)
+![Aba de exibição de contato do item de menu lista de contatos em uma categoria](../../../pt/images/menu-items/contacts-list-contacts-in-a-category/03-contacts-featured-contacts-form-tab.png)
 
 - **Escolher um Layout** Selecionar na lista de modelos.
 - **Categoria de Contato** Mostrar ou ocultar a exibição da Categoria de Contato.
@@ -111,7 +111,7 @@ Os campos de Exibição de Contato controlam a aparência do layout da lista.
 As Opções de E-mail de Contato controlam a aparência do *Formulário de Contato* de um Contato
 se ele estiver habilitado.
 
-![Aba de opções de e-mail do item de menu lista de contatos em uma categoria](../../../pt/images/menu-items/contacts-featured-contacts-mail-options-tab.png)
+![Aba de opções de e-mail do item de menu lista de contatos em uma categoria](../../../pt/images/menu-items/contacts-list-contacts-in-a-category/04-contacts-featured-contacts-mail-options-tab.png)
 
 - **Formulário de Contato** Mostrar ou ocultar o *formulário de contato* do contato.
 - **Enviar Cópia para o Remetente** Mostrar ou ocultar uma caixa

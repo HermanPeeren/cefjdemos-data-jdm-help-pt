@@ -26,7 +26,7 @@ Alguns aspectos desta página estão cobertos em artigos de Ajuda separados:
 
 Este exemplo é uma página de *Artigos: Editar Grupo de Campos*. *Contatos: Editar Grupo de Campos* e *Usuários: Editar Grupo de Campos* são semelhantes.
 
-![artigos editar grupo de campos](../../../pt/images/fields/articles-edit-field-group.png)
+![artigos editar grupo de campos](../../../pt/images/fields/field-groups-edit/01-articles-edit-field-group.png)
 
 ## Campos do Formulário
 

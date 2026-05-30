@@ -25,7 +25,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![Lista de categorias de banners](../../../pt/images/banners/banners-categories-list.png)
+![Lista de categorias de banners](../../../pt/images/banners/banners-categories/01-banners-categories-list.png)
 
 ## Dicas
 

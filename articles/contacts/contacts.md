@@ -24,7 +24,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![Lista de contatos](../../../pt/images/contacts/contacts-list.png)
+![Lista de contatos](../../../pt/images/contacts/contacts/01-contacts-list.png)
 
 *Traduzido por openai.com*
 

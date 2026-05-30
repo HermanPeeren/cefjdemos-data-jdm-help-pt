@@ -29,7 +29,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![lista de menus](../../../pt/images/menus/menus-list.png)
+![lista de menus](../../../pt/images/menus/menus/01-menus-list.png)
 
 ## Cabeçalhos de Coluna
 

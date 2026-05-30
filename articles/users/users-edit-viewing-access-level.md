@@ -21,7 +21,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![usuários visualizando níveis de acesso](../../../pt/images/users/users-edit-viewing-access-level-details-tab.png)
+![usuários visualizando níveis de acesso](../../../pt/images/users/users-edit-viewing-access-level/01-users-edit-viewing-access-level-details-tab.png)
 
 ### Aba de Detalhes do Nível
 
@@ -31,7 +31,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ### Aba de Grupos de Usuários Com Acesso de Visualização
 
-![usuários visualizando níveis de acesso](../../../pt/images/users/users-edit-viewing-access-level-ugwva-tab.png)
+![usuários visualizando níveis de acesso](../../../pt/images/users/users-edit-viewing-access-level/02-users-edit-viewing-access-level-ugwva-tab.png)
 
 Marque uma caixa de seleção para adicionar um grupo de usuários a um nível de visualização. No exemplo mostrado, todos os Grupos são filhos de Público, por isso não é necessário marcar nenhum dos grupos filhos. Eles herdam as permissões de acesso Público. Este recurso deve ser usado apenas para grupos personalizados!
 

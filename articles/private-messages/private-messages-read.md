@@ -18,7 +18,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![visão de mensagens privadas](../../../pt/images/private-messages/private-messages-view.png)
+![visão de mensagens privadas](../../../pt/images/private-messages/private-messages-read/01-private-messages-view.png)
 
 ## Detalhes
 

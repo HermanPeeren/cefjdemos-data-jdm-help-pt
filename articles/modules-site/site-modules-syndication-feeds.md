@@ -27,7 +27,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![guia do módulo de feeds de distribuição](../../../pt/images/modules-site/modules-syndication-feeds-module-tab.png)
+![guia do módulo de feeds de distribuição](../../../pt/images/modules-site/site-modules-syndication-feeds/01-modules-syndication-feeds-module-tab.png)
 
 ## Campos do Formulário
 

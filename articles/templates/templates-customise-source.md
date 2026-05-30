@@ -18,7 +18,7 @@ A página *Modelos: Personalizar Fonte* é onde o código-fonte dos arquivos de 
 
 ## Captura de Tela
 
-![Modelos personalizados aba do editor cassiopeia](../../../pt/images/templates/templates-customise-cassiopeia-edit-component-editor-tab.png)
+![Modelos personalizados aba do editor cassiopeia](../../../pt/images/templates/templates-customise-source/01-templates-customise-cassiopeia-edit-component-editor-tab.png)
 
 ## Campos do Formulário
 

@@ -23,7 +23,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![barra de ferramentas de módulos aba do módulo](../../../pt/images/modules-admin/modules-toolbar-module-tab.png)
+![barra de ferramentas de módulos aba do módulo](../../../pt/images/modules-admin/admin-modules-toolbar/01-modules-toolbar-module-tab.png)
 
 ## Campos do Formulário
 

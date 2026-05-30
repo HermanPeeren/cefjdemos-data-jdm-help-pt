@@ -18,7 +18,7 @@ Alguns aspectos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![opções de marcações na aba de itens marcados](../../../pt/images/tags/tags-options-tagged-items-tab.png)
+![opções de marcações na aba de itens marcados](../../../pt/images/tags/tags-options/01-tags-options-tagged-items-tab.png)
 
 ## Campos do Formulário
 
@@ -41,7 +41,7 @@ Alguns aspectos desta página são abordados em artigos de Ajuda separados:
 
 ### Aba de Seleção de Itens
 
-![opções de tags aba de itens marcados](../../../pt/images/tags/tags-options-item-selection-tab.png)
+![opções de tags aba de itens marcados](../../../pt/images/tags/tags-options/02-tags-options-item-selection-tab.png)
 
 - **Comprimento Mínimo de Pesquisa** Esta configuração controla o comprimento mínimo de caracteres para a pesquisa e adição de tags usando o modo Ajax do campo de tags.
 - **Tipo de Correspondência** Todos retornarão itens que possuem todas as tags. Qualquer um retornará itens que tenham pelo menos uma das tags.
@@ -51,7 +51,7 @@ Alguns aspectos desta página são abordados em artigos de Ajuda separados:
 
 ### Aba Listar Todas as Tags
 
-![opções de tags aba de listar todas as tags](../../../pt/images/tags/tags-options-list-all-tags-tab.png)
+![opções de tags aba de listar todas as tags](../../../pt/images/tags/tags-options/03-tags-options-list-all-tags-tab.png)
 
 - **Layout Padrão para Listar Todas as Tags** Escolha um layout padrão para a Lista de todas as tags.
 - **Ordem** Ordem em que itens serão exibidos.
@@ -63,7 +63,7 @@ Alguns aspectos desta página são abordados em artigos de Ajuda separados:
 
 ### Aba de Layout Compartilhado
 
-![opções de tags aba de layout compartilhado](../../../pt/images/tags/tags-options-shared-layout-tab.png)
+![opções de tags aba de layout compartilhado](../../../pt/images/tags/tags-options/04-tags-options-shared-layout-tab.png)
 
 - **Campo de Filtro** Mostrar ou não um campo de Filtro para a lista. Selecione Ocultar para esconder o campo de filtro.
 - **Selecionar Exibição** Mostrar ou ocultar a lista suspensa de seleção de exibição.
@@ -72,13 +72,13 @@ Alguns aspectos desta página são abordados em artigos de Ajuda separados:
 
 ### Aba de Entrada de Dados
 
-![opções de tags aba de entrada de dados](../../../pt/images/tags/tags-options-data-entry-tab.png)
+![opções de tags aba de entrada de dados](../../../pt/images/tags/tags-options/05-tags-options-data-entry-tab.png)
 
 - **Modo de Entrada de Tag** O modo Ajax busca a tag enquanto está digitando e permite a criação rápida de tags. As tags aninhadas mostram uma visualização em árvore com todas as tags disponíveis.
 
 ### Aba de Integração
 
-![opções de tags aba de itens marcados](../../../pt/images/tags/tags-options-integration-tab.png)
+![opções de tags aba de itens marcados](../../../pt/images/tags/tags-options/06-tags-options-integration-tab.png)
 
 - **Mostrar Link de Feed** Mostrar ou ocultar um Link de Feed RSS. (Um Link de Feed aparecerá como um ícone de feed na barra de endereços da maioria dos navegadores modernos).
 

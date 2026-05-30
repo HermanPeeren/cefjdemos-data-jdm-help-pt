@@ -25,7 +25,7 @@ Existem duas maneiras de acessar a página de lista de Categorias:
 
 ## Captura de Tela
 
-![Artigos: Lista de Categorias](../../../pt/images/articles/articles-categories-list.png)
+![Artigos: Lista de Categorias](../../../pt/images/articles/articles-categories/01-articles-categories-list.png)
 
 ## Cabeçalhos de Colunas
 

@@ -25,7 +25,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![pesquisa inteligente conteúdo indexado](../../../pt/images/smart-search/smart-search-indexed-content.png)
+![pesquisa inteligente conteúdo indexado](../../../pt/images/smart-search/smart-search-indexed-content/01-smart-search-indexed-content.png)
 
 ## Criar um Índice
 

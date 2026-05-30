@@ -22,7 +22,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![Instalação de extensões de idiomas](../../../pt/images/extensions/languages-install.png)
+![Instalação de extensões de idiomas](../../../pt/images/extensions/extensions-languages/01-languages-install.png)
 
 ## Cabeçalhos de Colunas
 

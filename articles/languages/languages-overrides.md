@@ -21,7 +21,7 @@ Alguns elementos desta página são cobertos em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![Lista de Substituições de Idiomas](../../../pt/images/languages/languages-overrides-list.png)
+![Lista de Substituições de Idiomas](../../../pt/images/languages/languages-overrides/01-languages-overrides-list.png)
 
 ## Cabeçalhos de Coluna
 

@@ -16,7 +16,7 @@ Selecione **Usuários → Privacidade → Funcionalidades** no menu do Admin
 
 ## Captura de Tela
 
-![recursos de extensão de privacidade](../../../pt/images/privacy/privacy-capabilities.png)
+![recursos de extensão de privacidade](../../../pt/images/privacy/privacy-extension-capabilities/01-privacy-capabilities.png)
 
 Não há ações do usuário nesta página, exceto expandir e ler os relatórios individuais.
 *Traduzido por openai.com*

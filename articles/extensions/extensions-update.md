@@ -23,7 +23,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de tela
 
-![Lista de atualizações de extensões](../../../pt/images/extensions/update-list.png)
+![Lista de atualizações de extensões](../../../pt/images/extensions/extensions-update/01-update-list.png)
 
 ## Dicas
 

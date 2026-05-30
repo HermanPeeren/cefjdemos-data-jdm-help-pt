@@ -6,7 +6,7 @@ A aba *Módulo: Atribuição de Menu* é usada com pequenas variações em todos
 
 ## Captura de Tela
 
-![Guia avançado de módulos](../../../pt/images/modules/modules-custom-menu-assignment-tab.png)
+![Guia avançado de módulos](../../../pt/images/modules/modules-menu-assignment-tab/01-modules-custom-menu-assignment-tab.png)
 
 ## Campos do Formulário
 

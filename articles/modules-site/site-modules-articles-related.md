@@ -26,7 +26,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de tela
 
-![guia do módulo de artigos relacionados](../../../pt/images/modules-site/modules-articles-related-module-tab.png)
+![guia do módulo de artigos relacionados](../../../pt/images/modules-site/site-modules-articles-related/01-modules-articles-related-module-tab.png)
 
 ## Campos do Formulário
 

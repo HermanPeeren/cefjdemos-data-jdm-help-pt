@@ -23,7 +23,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![módulos guia do módulo de status multilíngue](../../../pt/images/modules-admin/modules-multilingual-status-module-tab.png)
+![módulos guia do módulo de status multilíngue](../../../pt/images/modules-admin/admin-modules-multilingual-status/01-modules-multilingual-status-module-tab.png)
 
 ## Campos de Formulário
 

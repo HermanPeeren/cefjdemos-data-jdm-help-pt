@@ -35,7 +35,7 @@ Para editar um Item de Menu:
 
 ## Captura de Tela
 
-![Item de Menu Artigos - Guia de detalhes de Artigo Único](../../../pt/images/menu-items/articles-single-article-details-tab.png)
+![Item de Menu Artigos - Guia de detalhes de Artigo Único](../../../pt/images/menu-items/articles-single-article/01-articles-single-article-details-tab.png)
 
 ## Campos do Formulário
 

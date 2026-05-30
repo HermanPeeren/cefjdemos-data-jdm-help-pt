@@ -26,7 +26,7 @@ Alguns aspectos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![Contatos aba editar contato](../../../pt/images/contacts/contacts-edit-contact-tab.png)
+![Contatos aba editar contato](../../../pt/images/contacts/contacts-edit/01-contacts-edit-contact-tab.png)
 
 ## Campos do Formulário
 
@@ -70,13 +70,13 @@ Aqui você insere as informações básicas sobre o contato.
 
 ### Aba Informações Diversas
 
-![Aba editar contato de contatos](../../../pt/images/contacts/contacts-edit-miscellaneous-tab.png)
+![Aba editar contato de contatos](../../../pt/images/contacts/contacts-edit/02-contacts-edit-miscellaneous-tab.png)
 
 Outras informações sobre este Contato podem ser inseridas usando o editor.
 
 ### Aba Exibição
 
-![Aba editar contato de contatos](../../../pt/images/contacts/contacts-edit-display-tab.png)
+![Aba editar contato de contatos](../../../pt/images/contacts/contacts-edit/03-contacts-edit-display-tab.png)
 
 - **Mostrar Categoria** Mostrar ou ocultar a categoria do Contato.
 - **Mostrar Lista de Contatos** Mostrar ou ocultar a lista de Contatos.
@@ -104,7 +104,7 @@ Outras informações sobre este Contato podem ser inseridas usando o editor.
 
 ### Aba Formulário
 
-![Aba editar contato de contatos](../../../pt/images/contacts/contacts-edit-form-tab.png)
+![Aba editar contato de contatos](../../../pt/images/contacts/contacts-edit/04-contacts-edit-form-tab.png)
 
 - **Formulário de Contato** Mostrar ou ocultar o formulário de E-mail. Se Mostrar estiver selecionado, um formulário é exibido permitindo ao usuário enviar um e-mail para o Contato a partir do site.
 - **Enviar Cópia ao Remetente** Mostrar ou ocultar a caixa de seleção: *Enviar uma cópia desta mensagem para o seu próprio endereço de e-mail.*

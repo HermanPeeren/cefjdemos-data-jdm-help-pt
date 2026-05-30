@@ -21,7 +21,7 @@ Selecione **Componentes → Tags** no menu do Administrador.
 
 ## Captura de tela
 
-![lista de tags](../../../pt/images/tags/tags-list.png)
+![lista de tags](../../../pt/images/tags/tags/01-tags-list.png)
 
 ## Dicas
 

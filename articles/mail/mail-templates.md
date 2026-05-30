@@ -22,7 +22,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![Lista de Modelos de E-mail](../../../pt/images/mail/mail-templates.png)
+![Lista de Modelos de E-mail](../../../pt/images/mail/mail-templates/01-mail-templates.png)
 
 ## Cabeçalhos de Coluna
 

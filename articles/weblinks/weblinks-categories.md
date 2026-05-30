@@ -20,7 +20,7 @@ Selecione **Componentes → Weblinks → Categorias** no menu do Administrad
 
 ## Captura de tela
 
-![lista de links da web](../../../pt/images/weblinks/web-links-categories-list.png)
+![lista de links da web](../../../pt/images/weblinks/weblinks-categories/01-web-links-categories-list.png)
 
 *Traduzido por openai.com*
 

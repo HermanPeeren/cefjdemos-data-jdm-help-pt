@@ -24,7 +24,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![guia do módulo de categorias de artigos](../../../pt/images/modules-site/modules-articles-categories-module-tab.png)
+![guia do módulo de categorias de artigos](../../../pt/images/modules-site/site-modules-articles-categories/01-modules-articles-categories-module-tab.png)
 
 ## Campos do Formulário
 

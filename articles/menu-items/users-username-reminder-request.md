@@ -33,7 +33,7 @@ Para editar um item de menu existente *Lembrete de Nome de Usuário*:
 
 ## Captura de Tela
 
-![Aba de detalhes do perfil do usuário](../../../pt/images/menu-items/users-username-reminder-request-details-tab.png)
+![Aba de detalhes do perfil do usuário](../../../pt/images/menu-items/users-username-reminder-request/01-users-username-reminder-request-details-tab.png)
 
 Todos os campos de entrada do formulário estão cobertos nos *Elementos Comuns*.
 

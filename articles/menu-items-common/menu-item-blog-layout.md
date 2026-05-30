@@ -13,7 +13,7 @@ Todos os itens do menu têm um layout semelhante, mas alguns dos campos do formu
 
 ## Captura de Tela
 
-![Guia Layout do Blog no Item de Menu](../../../pt/images/menu-items-common/articles-category-blog-blog-layout-tab.png)
+![Guia Layout do Blog no Item de Menu](../../../pt/images/menu-items-common/menu-item-blog-layout/01-articles-category-blog-blog-layout-tab.png)
 
 ## Campos do Formulário
 

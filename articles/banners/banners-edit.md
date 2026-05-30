@@ -23,7 +23,7 @@ No menu do Administrador:
 
 Um banner pode ser uma imagem clicável ou algum código personalizado. O Tipo de Imagem é mostrado na captura de tela abaixo. O tipo personalizado tem a caixa de seleção de imagem substituída por uma área de texto para código.
 
-![Guia de edição de detalhes do banner](../../../pt/images/banners/banners-edit-details-tab.png)
+![Guia de edição de detalhes do banner](../../../pt/images/banners/banners-edit/01-banners-edit-details-tab.png)
 
 ## Campos do Formulário
 
@@ -58,7 +58,7 @@ Um banner pode ser uma imagem clicável ou algum código personalizado. O Tipo d
 
 ### Aba de Detalhes do Banner
 
-![Banners editar aba de detalhes do banner](../../../pt/images/banners/banners-edit-banner-details-tab.png)
+![Banners editar aba de detalhes do banner](../../../pt/images/banners/banners-edit/02-banners-edit-banner-details-tab.png)
 
 - **Máx. Impressões** O número de impressões adquiridas para este Banner. As impressões são o número de vezes que um Banner será exibido em uma página. Selecione a caixa 'Ilimitado' se for permitido um número ilimitado de Impressões.
 - **Total de Impressões** O número de vezes que este Banner foi exibido em uma página da web para um usuário. Nenhuma entrada é permitida. Você pode redefinir este número para 0 pressionando o botão 'Redefinir impressões'.

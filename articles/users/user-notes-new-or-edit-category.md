@@ -22,7 +22,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de tela
 
-![lista de notas de usuários](../../../pt/images/users/users-user-notes-edit-category.png)
+![lista de notas de usuários](../../../pt/images/users/user-notes-new-or-edit-category/01-users-user-notes-edit-category.png)
 
 ## Campos do Formulário
 

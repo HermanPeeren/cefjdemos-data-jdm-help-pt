@@ -24,7 +24,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de tela
 
-![aba do módulo de banners](../../../pt/images/modules-site/modules-banners-module-tab.png)
+![aba do módulo de banners](../../../pt/images/modules-site/site-modules-banners/01-modules-banners-module-tab.png)
 
 ## Campos do Formulário
 

@@ -20,7 +20,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![modelos cassiopeia editar estilo aba do editor](../../../pt/images/templates/templates-site-edit-style-details-tab.png)
+![modelos cassiopeia editar estilo aba do editor](../../../pt/images/templates/templates-edit-style/01-templates-site-edit-style-details-tab.png)
 
 ## Campos do Formulário
 
@@ -32,7 +32,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ### Aba Avançada
 
-![templates cassiopeia editar aba de editor de estilo](../../../pt/images/templates/templates-site-edit-style-advanced-tab.png)
+![templates cassiopeia editar aba de editor de estilo](../../../pt/images/templates/templates-edit-style/02-templates-site-edit-style-advanced-tab.png)
 
 Esta seção pode não estar presente para todos os estilos. Se um template do qual um estilo é derivado tiver opções configuráveis, elas estarão presentes aqui. São essas opções configuráveis ​​adicionais que permitem que você tenha múltiplos estilos diferentes de templates com variações dessas opções. As opções disponíveis variam com base nas opções que o desenvolvedor do template disponibilizou.
 
@@ -52,7 +52,7 @@ Se você fornecer sua própria Marca Pequena, também precisará fornecer uma su
 
 ### Aba de Atribuição de Menu
 
-![templates cassiopeia editar aba de editor de estilo de menu](../../../pt/images/templates/templates-site-edit-style-menu-assignment-tab.png)
+![templates cassiopeia editar aba de editor de estilo de menu](../../../pt/images/templates/templates-edit-style/03-templates-site-edit-style-menu-assignment-tab.png)
 
 Esta seção contém todos os itens de menu configurados no seu site Joomla! Para aplicar o estilo atual à página web correspondente a um item de menu, marque a caixa ao lado do item de menu. Você pode pressionar o botão *Alternar Seleção* para inverter as seleções de itens de menu.
 

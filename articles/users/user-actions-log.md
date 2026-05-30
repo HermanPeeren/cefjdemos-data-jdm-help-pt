@@ -19,7 +19,7 @@ Selecione **Usuários → Registro de Ações do Usuário** no menu do Adminis
 
 ## Captura de Tela
 
-![lista de ações do usuário](../../../pt/images/users/user-actions-log-list.png)
+![lista de ações do usuário](../../../pt/images/users/user-actions-log/01-user-actions-log-list.png)
 
 *Traduzido por openai.com*
 

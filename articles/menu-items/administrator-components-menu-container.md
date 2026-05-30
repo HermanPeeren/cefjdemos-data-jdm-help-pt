@@ -55,7 +55,7 @@ Para editar um Item de Menu de Container de Componente existente, selecione seu 
 
 ## Captura de tela
 
-![Menu Item Componentes Container de Menu](../../../en/images/menu-items/administrator-components-menu-container.png)
+![Menu Item Componentes Container de Menu](../../../en/images/menu-items/administrator-components-menu-container/01-administrator-components-menu-container.png)
 
 ## Campos do Formulário
 

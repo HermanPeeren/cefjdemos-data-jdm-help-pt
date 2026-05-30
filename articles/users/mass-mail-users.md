@@ -16,7 +16,7 @@ Selecione **Usuários → Enviar E-mail em Massa para Usuários** no menu do Adm
 
 ## Captura de Tela
 
-![usuários de e-mail em massa](../../../pt/images/users/mass-mail-users.png)
+![usuários de e-mail em massa](../../../pt/images/users/mass-mail-users/01-mass-mail-users.png)
 
 ## Detalhes e Mensagem
 

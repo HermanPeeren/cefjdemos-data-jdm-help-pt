@@ -34,13 +34,13 @@ Para editar um item de menu **Listar Todas as Categorias de Links Web** existent
 
 ## Captura de Tela
 
-![Tipo de item de menu Listar Todas as Categorias de Links da Web](../../../pt/images/menu-items/weblinks-list-all-web-link-categories-details-tab.png)
+![Tipo de item de menu Listar Todas as Categorias de Links da Web](../../../pt/images/menu-items/weblinks-weblink-categories/01-weblinks-list-all-web-link-categories-details-tab.png)
 
 ## Campos do Formulário
 
 ### Aba Categorias
 
-![Tipo de item do menu Listar Todas as Categorias de Links da Web](../../../pt/images/menu-items/weblinks-list-all-web-link-categories-categories-tab.png)
+![Tipo de item do menu Listar Todas as Categorias de Links da Web](../../../pt/images/menu-items/weblinks-weblink-categories/02-weblinks-list-all-web-link-categories-categories-tab.png)
 
 - **Descrição da Categoria de Nível Superior** Mostrar ou ocultar a descrição da categoria de nível superior. Note que essa descrição pode ser substituída para este layout inserindo uma Descrição Alternativa abaixo.
 - **Descrição Alternativa** Insira uma descrição opcional para substituir a descrição da categoria para este layout. Se a opção Descrição de Nível Superior estiver definida como *Mostrar*, esta descrição inserida será exibida em vez da descrição normal da categoria.

@@ -24,7 +24,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![guia do módulo artigos mais recentes](../../../pt/images/modules-site/modules-articles-latest-module-tab.png)
+![guia do módulo artigos mais recentes](../../../pt/images/modules-site/site-modules-articles-latest/01-modules-articles-latest-module-tab.png)
 
 ## Campos do Formulário
 

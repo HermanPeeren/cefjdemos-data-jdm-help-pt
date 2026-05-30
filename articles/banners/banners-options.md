@@ -19,7 +19,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![Guia de opções de banners para clientes](../../../pt/images/banners/banners-options-client-tab.png)
+![Guia de opções de banners para clientes](../../../pt/images/banners/banners-options/01-banners-options-client-tab.png)
 
 ## Campos do Formulário
 
@@ -35,7 +35,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 Esta seção permite configurar opções de histórico de versões para Banners, Clientes de Banners e Categorias de Banners.
 
-![Aba de histórico de opções de Banners](../../../pt/images/banners/banners-options-history-tab.png)
+![Aba de histórico de opções de Banners](../../../pt/images/banners/banners-options/02-banners-options-history-tab.png)
 
 - **Habilitar Versões** Indica ou não se deve salvar o histórico de versões para este componente. Se Não, o histórico de versões não será salvo para itens do componente ou para as categorias deste componente.
 - **Máximo de Versões** O número máximo de versões a ser armazenado para um item. Se um item for salvo e o número máximo de versões for atingido, a versão mais antiga será deletada automaticamente. Se definido como 0, as versões nunca serão deletadas automaticamente. Além disso, versões específicas podem ser marcadas como *Manter para Sempre* e não serão deletadas automaticamente. Note que as versões podem ser deletadas manualmente usando o botão Excluir na tela de Histórico de Versões.

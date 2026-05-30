@@ -21,7 +21,7 @@ Alguns aspectos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![opções de modelos aba de modelos](../../../pt/images/templates/templates-options-templates-tab.png)
+![opções de modelos aba de modelos](../../../pt/images/templates/template-options/01-templates-options-templates-tab.png)
 
 ## Campos do Formulário
 

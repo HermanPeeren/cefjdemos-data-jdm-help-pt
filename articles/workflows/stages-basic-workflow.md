@@ -31,7 +31,7 @@ Alguns elementos desta página estão cobertos em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![lista básica de etapas de fluxo de trabalho](../../../pt/images/workflows/stages-basic-workflow-list.png)
+![lista básica de etapas de fluxo de trabalho](../../../pt/images/workflows/stages-basic-workflow/01-stages-basic-workflow-list.png)
 
 *Traduzido por openai.com*
 

@@ -18,7 +18,7 @@ Alguns aspectos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![Opções de Cache](../../../pt/images/maintenance/cache-options.png)
+![Opções de Cache](../../../pt/images/maintenance/cache-options/01-cache-options.png)
 
 ## Dicas
 

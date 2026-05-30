@@ -24,7 +24,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de tela
 
-![módulos joomla versão aba do módulo](../../../pt/images/modules-admin/modules-joomla-version-module-tab.png)
+![módulos joomla versão aba do módulo](../../../pt/images/modules-admin/admin-modules-joomla-version-information/01-modules-joomla-version-module-tab.png)
 
 ## Campos de Formulário
 

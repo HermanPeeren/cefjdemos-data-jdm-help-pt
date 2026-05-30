@@ -21,11 +21,11 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela - Lista de Módulos de Administrador Instalados
 
-![lista de módulos do administrador](../../../pt/images/modules-admin/modules-administrator-list.png)
+![lista de módulos do administrador](../../../pt/images/modules-admin/admin-modules-administrator/01-modules-administrator-list.png)
 
 ## Captura de Tela - Lista de Módulos de Administrador Disponíveis
 
-![módulos de administrador disponíveis](../../../pt/images/modules-admin/modules-administrator-available.png)
+![módulos de administrador disponíveis](../../../pt/images/modules-admin/admin-modules-administrator/02-modules-administrator-available.png)
 
 ## Posições dos Módulos
 

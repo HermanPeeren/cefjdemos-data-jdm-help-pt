@@ -19,7 +19,7 @@ Alguns aspectos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![Edição de Tour Guiado](../../../pt/images/guided-tours/guided-tours-edit-tour.png)
+![Edição de Tour Guiado](../../../pt/images/guided-tours/guided-tours-edit-tour/01-guided-tours-edit-tour.png)
 
 ## Campos do Formulário
 

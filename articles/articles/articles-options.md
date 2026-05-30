@@ -17,7 +17,7 @@ Selecione o botão **Opções** na Barra de Ferramentas de qualquer página da l
 
 ## Captura de Tela
 
-![Captura de tela das opções de artigos](../../../pt/images/articles/articles-options-articles-tab.png)
+![Captura de tela das opções de artigos](../../../pt/images/articles/articles-options/01-articles-options-articles-tab.png)
 
 ## Campos de Formulário
 
@@ -67,7 +67,7 @@ Essas configurações se aplicam aos layouts de artigos, a menos que sejam alter
 
 Estas opções controlam o layout da página de edição de artigos.
 
-![Opções de artigos aba de layout de edição](../../../pt/images/articles/articles-options-editing-layout-tab.png)
+![Opções de artigos aba de layout de edição](../../../pt/images/articles/articles-options/02-articles-options-editing-layout-tab.png)
 
 - **Permitir Captcha ao enviar** Selecione o plugin de captcha que será utilizado no formulário de envio de artigo. Se *Usar Global* estiver selecionado, certifique-se de que um plugin de captcha esteja selecionado na Configuração Global.
 - **Opções de Publicação** Ocultar a aba de Opções de Publicação no Backend ao editar artigos. Isso significa que os usuários do Backend não poderão editar os campos nesta aba. Esses campos sempre estarão definidos para seus valores padrão.
@@ -93,7 +93,7 @@ Estas opções controlam o layout da página de edição de artigos.
 
 Essas configurações se aplicam às Opções de Categoria de Artigos, a menos que sejam alteradas pelas configurações individuais de categoria ou menu.
 
-![Opções de artigos aba categoria](../../../pt/images/articles/articles-options-category-tab.png)
+![Opções de artigos aba categoria](../../../pt/images/articles/articles-options/03-articles-options-category-tab.png)
 
 - **Escolher um Layout** Selecione o layout padrão para exibir quando um link de Categoria for selecionado.
 - **Título da Categoria** Mostrar o título da categoria.
@@ -111,7 +111,7 @@ Essas configurações se aplicam às Opções de Categoria de Artigos, a menos q
 
 Essas configurações se aplicam às Opções de Categorias de Artigos, a menos que sejam alteradas pelas configurações individuais de categoria ou menu.
 
-![Opções de artigos aba categorias](../../../pt/images/articles/articles-options-categories-tab.png)
+![Opções de artigos aba categorias](../../../pt/images/articles/articles-options/04-articles-options-categories-tab.png)
 
 - **Descrição da Categoria de Nível Superior** Mostrar a descrição para a categoria de nível superior.
 - **Níveis de Subcategorias** Controlar quantos níveis de subcategorias exibir.
@@ -123,7 +123,7 @@ Essas configurações se aplicam às Opções de Categorias de Artigos, a menos 
 
 Essas configurações se aplicam a layouts de blog ou destaque, a menos que sejam alteradas para um item de menu específico.
 
-![Opções de artigos aba layouts de blog e destaque](../../../pt/images/articles/articles-options-blog-layouts-tab.png)
+![Opções de artigos aba layouts de blog e destaque](../../../pt/images/articles/articles-options/05-articles-options-blog-layouts-tab.png)
 
 - **\# Artigos Principais** Número de Artigos a serem mostrados usando a largura total da área de exibição principal. "0" significa que nenhum Artigo será exibido usando a largura total. Se um Artigo tiver uma quebra "Leia mais...", apenas a parte do texto antes da quebra (o texto de Introdução) será exibida.
 - **Classe do Artigo Principal** Adicione qualquer classe CSS para personalizar o layout. Adicione uma borda superior com a classe boxed. Para posição de imagem, use por exemplo imagem-esquerda, imagem-direita. Adicione imagem-alternada para ordenação alternada de imagens de introdução.
@@ -144,7 +144,7 @@ Essas configurações se aplicam a layouts de blog ou destaque, a menos que seja
 
 Essas configurações se aplicam às Opções de Layouts de Lista, a menos que sejam alteradas para um item de menu ou categoria específico.
 
-![Opções de artigos aba layouts de lista](../../../pt/images/articles/articles-options-list-layouts-tab.png)
+![Opções de artigos aba layouts de lista](../../../pt/images/articles/articles-options/06-articles-options-list-layouts-tab.png)
 
 - **Exibir Seleção** Mostrar o controle Exibir \# que permite ao usuário selecionar o número de artigos a exibir.
 - **Campo de Filtro** Mostrar um campo de texto no Frontend onde um usuário pode filtrar os artigos. Opções no menu de edição do item de Backend.
@@ -168,7 +168,7 @@ Essas configurações se aplicam às Opções de Layouts de Lista, a menos que s
 
 Essas configurações se aplicam às Opções Compartilhadas em layouts de Lista, Blog e Destaque, a menos que sejam alteradas pelas configurações de menu.
 
-![Opções de artigos aba compartilhada](../../../pt/images/articles/articles-options-shared-tab.png)
+![Opções de artigos aba compartilhada](../../../pt/images/articles/articles-options/07-articles-options-shared-tab.png)
 
 - **Ordem da Categoria**
   - *Sem Ordem* Os artigos são ordenados apenas pela Ordem dos Artigos, sem considerar a Categoria.
@@ -204,7 +204,7 @@ Essas configurações se aplicam às Opções Compartilhadas em layouts de Lista
 
 Essas configurações determinam como o Componente de Artigos será integrado com outras extensões.
 
-![Opções de artigos aba integração](../../../pt/images/articles/articles-options-integration-tab.png)
+![Opções de artigos aba integração](../../../pt/images/articles/articles-options/08-articles-options-integration-tab.png)
 
 #### Painel de Feed de Notícias
 

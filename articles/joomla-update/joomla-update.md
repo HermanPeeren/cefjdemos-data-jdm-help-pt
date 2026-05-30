@@ -18,15 +18,15 @@ Além disso, o **Sistema → Painel de Atualização → Joomla** exibirá um vi
 
 Se o seu site estiver atualizado, você verá esta tela:
 
-![Carregar & Atualizar atualizado](../../../en/images/joomla-update/upload-update-up-to-date.png)
+![Carregar & Atualizar atualizado](../../../en/images/joomla-update/joomla-update/01-upload-update-up-to-date.png)
 
 Se uma atualização estiver disponível, você verá esta tela:
 
-![Carregar & Atualizar atualização disponível](../../../en/images/joomla-update/upload-update-available.png)
+![Carregar & Atualizar atualização disponível](../../../en/images/joomla-update/joomla-update/02-upload-update-available.png)
 
 Ao atualizar para uma versão principal ou secundária, você verá uma tela de verificação pré-atualização:
 
-![Carregar & Atualizar verificação pré-atualização](../../../en/images/joomla-update/upload-update-pre-update-check.png)
+![Carregar & Atualizar verificação pré-atualização](../../../en/images/joomla-update/joomla-update/03-upload-update-pre-update-check.png)
 
 Selecione cada um dos três itens do menu para ver se algo precisa de atenção.
 
@@ -49,7 +49,7 @@ Você deve ter o *upload_max_filesize* e o *post_max_size* do seu PHP definidos 
 e seu limite de memória PHP definido para 256 Mb. Caso contrário, a atualização pode falhar. Uma
 boa razão para fazer aquele backup!
 
-![Upload & Update upload and install](../../../en/images/joomla-update/upload-update-upload-install.png)
+![Upload & Update upload and install](../../../en/images/joomla-update/joomla-update/04-upload-update-upload-install.png)
 
 ## Opções de Atualização
 

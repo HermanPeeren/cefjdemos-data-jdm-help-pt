@@ -24,7 +24,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![Aba de edição de categoria de contatos](../../../pt/images/contacts/contacts-edit-category-category-tab.png)
+![Aba de edição de categoria de contatos](../../../pt/images/contacts/contacts-edit-category/01-contacts-edit-category-category-tab.png)
 
 ## Campos do Formulário
 

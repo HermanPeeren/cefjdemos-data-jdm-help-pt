@@ -47,7 +47,7 @@ Apenas um método é necessário para instalar uma determinada Extensão. O proc
 
 ## Aba Enviar Arquivo do Pacote
 
-![Extensão instalar aba de enviar arquivo do pacote](../../../pt/images/extensions/install-upload-package-file.png)
+![Extensão instalar aba de enviar arquivo do pacote](../../../pt/images/extensions/extensions-install/01-install-upload-package-file.png)
 
 - Arraste e solte ou navegue até o local onde você baixou o arquivo de
   arquivo da extensão.
@@ -58,7 +58,7 @@ definido para sua instalação. Se você não puder aumentar esse valor, pode us
 
 ## Instalar a partir da Aba de Pasta
 
-![Instalação da extensão a partir da aba de pasta](../../../pt/images/extensions/install-from-folder.png)
+![Instalação da extensão a partir da aba de pasta](../../../pt/images/extensions/extensions-install/02-install-from-folder.png)
 
 1. Crie um diretório temporário no seu disco rígido local e descompacte o arquivo de arquivo da extensão nesse diretório temporário.
 2. Usando FTP, faça o upload do conteúdo desse diretório (incluindo arquivos e subdiretórios) para um diretório no seu servidor.
@@ -69,7 +69,7 @@ Note que é uma prática comum colocar a pasta contendo a sua extensão descompa
 
 ## Instalar a partir da guia URL
 
-![Instalar extensão a partir da guia URL](../../../pt/images/extensions/install-from-url.png)
+![Instalar extensão a partir da guia URL](../../../pt/images/extensions/extensions-install/03-install-from-url.png)
 
 Em vez de baixar o arquivo do pacote para o seu computador local, basta especificar o URL do arquivo do pacote alvo. Em seguida, clique no botão "Verificar e Instalar" e o Joomla! fará a instalação automaticamente diretamente desse URL. *Note que, com este método, você não terá uma cópia do arquivo do pacote em seu computador local.*
 
@@ -79,7 +79,7 @@ Para instalar uma extensão diretamente do Diretório de Extensões
 do Joomla (JED). Você pode selecionar extensões para listar por Categoria ou 
 pode pesquisar por nome parcial.
 
-![Instalação de extensão pela guia da web](../../../pt/images/extensions/install-from-web.png)
+![Instalação de extensão pela guia da web](../../../pt/images/extensions/extensions-install/04-install-from-web.png)
 
 ## Dicas
 

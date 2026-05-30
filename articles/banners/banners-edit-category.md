@@ -25,7 +25,7 @@ Navegue até a lista de Categorias de Banners:
 
 ## Captura de Tela
 
-![Banners editar categoria](../../../pt/images/banners/banners-edit-category-category-tab.png)
+![Banners editar categoria](../../../pt/images/banners/banners-edit-category/01-banners-edit-category-category-tab.png)
 
 Consulte os Elementos Comuns para mais informações.  
 *Traduzido por openai.com*  

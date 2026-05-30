@@ -11,7 +11,7 @@ O Painel Inicial é o destino padrão de login no backend. De qualquer outro loc
 
 ## Captura de tela
 
-![painel inicial](../../../pt/images/site/home-dashboard.png)
+![painel inicial](../../../pt/images/site/site-control-panel/01-home-dashboard.png)
 
 ## Módulos
 

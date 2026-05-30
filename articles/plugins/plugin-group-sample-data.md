@@ -4,7 +4,7 @@
 
 Esses plugins fornecem dados de amostra para o módulo Sample Data, que podem ser exibidos no Painel Inicial. Se um plugin estiver desativado, ele não aparecerá ali.
 
-![Painel de dados de amostra no painel inicial](../../../en/images/plugins/plugin-group-sample-data.png)
+![Painel de dados de amostra no painel inicial](../../../en/images/plugins/plugin-group-sample-data/01-plugin-group-sample-data.png)
 
 ### Sample Data - Blog
 

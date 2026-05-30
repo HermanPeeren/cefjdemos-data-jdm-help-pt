@@ -33,13 +33,13 @@ Para editar um item de menu *Lista Compacta de Itens Marcados* existente:
 
 ## Captura de Tela
 
-![Lista Compacta de Itens Marcados na guia de detalhes](../../../pt/images/menu-items/tags-compact-list-of-tagged-items-details-tab.png)
+![Lista Compacta de Itens Marcados na guia de detalhes](../../../pt/images/menu-items/tags-compact-list-of-tagged-items/01-tags-compact-list-of-tagged-items-details-tab.png)
 
 ## Campos do Formulário
 
 ### Aba Opções de Tag
 
-![Lista Compacta de Itens Marcados aba de opções de tag](../../../pt/images/menu-items/tags-compact-list-of-tagged-items-tag-options-tab.png)
+![Lista Compacta de Itens Marcados aba de opções de tag](../../../pt/images/menu-items/tags-compact-list-of-tagged-items/02-tags-compact-list-of-tagged-items-tag-options-tab.png)
 
 - **Mostrar Nome da Tag** Para um layout com uma tag, mostrar ou ocultar o nome da tag.
 - **Imagem da Tag** Para um layout com uma tag, mostrar ou ocultar a imagem da tag.
@@ -51,7 +51,7 @@ Para editar um item de menu *Lista Compacta de Itens Marcados* existente:
 
 ### Aba Opções de Seleção de Item
 
-![Lista Compacta de Itens Marcados aba de detalhes](../../../pt/images/menu-items/tags-compact-list-of-tagged-items-item-selection-options-tab.png)
+![Lista Compacta de Itens Marcados aba de detalhes](../../../pt/images/menu-items/tags-compact-list-of-tagged-items/03-tags-compact-list-of-tagged-items-item-selection-options-tab.png)
 
 - **Tipo de Correspondência** Selecionar itens com qualquer uma das tags ou todas as tags. Qualquer um retornará itens que tenham pelo menos uma das tags.
 - **Tags Filhas** Incluir ou excluir tags filhas da lista de resultados.

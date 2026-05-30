@@ -18,7 +18,7 @@ A página do *Painel de Privacidade* lista o Tipo de Solicitação de Privacidad
 
 ## Captura de Tela
 
-![dashboard de privacidade](../../../pt/images/privacy/privacy-dashboard.png)
+![dashboard de privacidade](../../../pt/images/privacy/privacy-dashboard/01-privacy-dashboard.png)
 
 ## Painéis do Dashboard
 

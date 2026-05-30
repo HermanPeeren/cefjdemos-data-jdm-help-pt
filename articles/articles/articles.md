@@ -29,7 +29,7 @@ Existem duas maneiras de acessar a página da lista de Artigos:
 
 ## Captura de Tela
 
-![Lista de Artigos](../../../pt/images/articles/articles-list.png)
+![Lista de Artigos](../../../pt/images/articles/articles/01-articles-list.png)
 
 ## Cabeçalhos de Coluna
 

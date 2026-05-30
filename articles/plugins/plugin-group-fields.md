@@ -10,7 +10,7 @@ Este plugin permite que você crie novos campos do tipo `calendário` em qualque
 
 ### Campos - Caixas de Seleção
 
-![Formulário do plugin de caixas de seleção de campos](../../../en/images/plugins/plugin-group-fields-checkboxes.png)
+![Formulário do plugin de caixas de seleção de campos](../../../en/images/plugins/plugin-group-fields/01-plugin-group-fields-checkboxes.png)
 
 - **Valores da Caixa de Seleção** Os valores das caixas de seleção.
 
@@ -20,7 +20,7 @@ Este plugin permite que você crie novos campos do tipo `cor` em qualquer extens
 
 ### Campos - Editor
 
-![Formulário do plugin do editor de campos](../../../en/images/plugins/plugin-group-fields-editor.png)
+![Formulário do plugin do editor de campos](../../../en/images/plugins/plugin-group-fields/02-plugin-group-fields-editor.png)
 
 - **Mostrar Botões** Se os botões do plugin editors-xtd devem ser mostrados.
 - **Ocultar Botões** Selecione algumas opções.
@@ -30,7 +30,7 @@ Este plugin permite que você crie novos campos do tipo `cor` em qualquer extens
 
 ### Campos - Lista de Imagens
 
-![Formulário do plugin lista de imagens de campos](../../../en/images/plugins/plugin-group-fields-imagelist.png)
+![Formulário do plugin lista de imagens de campos](../../../en/images/plugins/plugin-group-fields/03-plugin-group-fields-imagelist.png)
 
 - **Diretório** O diretório com os arquivos de imagens a serem listados em relação à pasta padrão de imagens (configurada em Mídia > Opções).
 - **Múltiplo** Permitir que múltiplos valores sejam selecionados.
@@ -38,7 +38,7 @@ Este plugin permite que você crie novos campos do tipo `cor` em qualquer extens
 
 ### Campos - Inteiro
 
-![Formulário do plugin inteiro de campos](../../../en/images/plugins/plugin-group-fields-integer.png)
+![Formulário do plugin inteiro de campos](../../../en/images/plugins/plugin-group-fields/04-plugin-group-fields-integer.png)
 
 - **Múltiplo** Permitir que múltiplos valores sejam selecionados.
 - **Primeiro** Este valor é o mais baixo da lista.
@@ -47,14 +47,14 @@ Este plugin permite que você crie novos campos do tipo `cor` em qualquer extens
 
 ### Campos - Lista
 
-![Formulário do plugin de lista de campos](../../../en/images/plugins/plugin-group-fields-list.png)
+![Formulário do plugin de lista de campos](../../../en/images/plugins/plugin-group-fields/05-plugin-group-fields-list.png)
 
 - **Múltiplo** Permitir que múltiplos valores sejam selecionados.
 - **Valores da Lista** Os valores da lista.
 
 ### Campos - Mídia
 
-![Formulário do plugin de mídia de campos](../../../en/images/plugins/plugin-group-fields-media.png)
+![Formulário do plugin de mídia de campos](../../../en/images/plugins/plugin-group-fields/06-plugin-group-fields-media.png)
 
 - **Diretório** O diretório com os arquivos de imagens a serem listados em relação à pasta padrão de imagens (configurada em Mídia > Opções).
 - **Visualização** Mostra ou oculta a visualização da imagem selecionada.
@@ -62,7 +62,7 @@ Este plugin permite que você crie novos campos do tipo `cor` em qualquer extens
 
 ### Campos - Rádio
 
-![Formulário do plugin de rádio de campos](../../../en/images/plugins/plugin-group-fields-radio.png)
+![Formulário do plugin de rádio de campos](../../../en/images/plugins/plugin-group-fields/07-plugin-group-fields-radio.png)
 
 - **Valores de Rádio** Os valores da lista de rádio.
 
@@ -72,21 +72,21 @@ Plugin para criar um formulário repetível com campos personalizáveis
 
 ### Campos - SQL
 
-![Formulário do plugin SQL de campos](../../../en/images/plugins/plugin-group-fields-sql.png)
+![Formulário do plugin SQL de campos](../../../en/images/plugins/plugin-group-fields/08-plugin-group-fields-sql.png)
 
 - **Consulta** A consulta SQL que fornecerá os dados para a lista suspensa. A consulta deve retornar duas colunas: uma chamada `value`, que conterá os valores dos itens da lista; a outra chamada `text`, com o texto na lista suspensa.
 - **Múltiplo** Permitir que múltiplos valores sejam selecionados.
 
 ### Campos - Texto
 
-![Formulário do plugin de texto de campos](../../../en/images/plugins/plugin-group-fields-text.png)
+![Formulário do plugin de texto de campos](../../../en/images/plugins/plugin-group-fields/09-plugin-group-fields-text.png)
 
 - **Filtro** Permitir que o sistema salve certas tags html ou dados brutos.
 - **Comprimento Máximo** O número máximo de caracteres que pode ser inserido.
 
 ### Campos - Área de Texto
 
-![Formulário do plugin de área de texto de campos](../../../en/images/plugins/plugin-group-fields-textarea.png)
+![Formulário do plugin de área de texto de campos](../../../en/images/plugins/plugin-group-fields/10-plugin-group-fields-textarea.png)
 
 - **Linhas** A altura da área de texto visível em linhas. Se omitido, a altura é determinada pelo navegador. O valor não limita o número de linhas que podem ser inseridas.
 - **Colunas** A largura da área de texto visível em caracteres. Se omitido, a largura é determinada pelo navegador. O valor não limita o número de caracteres que podem ser inseridos.
@@ -95,7 +95,7 @@ Plugin para criar um formulário repetível com campos personalizáveis
 
 ### Campos - URL
 
-![Formulário do plugin de URL de campos](../../../en/images/plugins/plugin-group-fields-url.png)
+![Formulário do plugin de URL de campos](../../../en/images/plugins/plugin-group-fields/11-plugin-group-fields-url.png)
 
 - **Esquemas** Os esquemas permitidos.
 - **Relativo** URLs relativas são permitidas.
@@ -106,7 +106,7 @@ Este plugin permite que você crie novos campos do tipo `usuário` em qualquer e
 
 ### Campos - Lista de Grupos de Usuários
 
-![Formulário do plugin de lista de grupos de usuários de campos](../../../en/images/plugins/plugin-group-fields-usergrouplist.png)
+![Formulário do plugin de lista de grupos de usuários de campos](../../../en/images/plugins/plugin-group-fields/12-plugin-group-fields-usergrouplist.png)
 
 - **Múltiplo** Permitir que múltiplos valores sejam selecionados.
 

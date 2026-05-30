@@ -34,13 +34,13 @@ Para editar um item de menu existente de Listar Todas as Tags:
 
 ## Captura de Tela
 
-![Lista Compacta de Itens Marcados na aba de detalhes](../../../pt/images/menu-items/tags-list-all-tags-details-tab.png)
+![Lista Compacta de Itens Marcados na aba de detalhes](../../../pt/images/menu-items/tags-list-all-tags/01-tags-list-all-tags-details-tab.png)
 
 ## Campos de Formulário
 
 ### Aba de Opções
 
-![Lista Compacta de Itens Marcados aba de detalhes](../../../pt/images/menu-items/tags-list-all-tags-options-tab.png)
+![Lista Compacta de Itens Marcados aba de detalhes](../../../pt/images/menu-items/tags-list-all-tags/02-tags-list-all-tags-options-tab.png)
 
 - **Número de Colunas** O número de colunas para organizar as tags.
   Note que este pode não ser o número exibido se 12 não for divisível
@@ -63,7 +63,7 @@ Para editar um item de menu existente de Listar Todas as Tags:
 
 ### Aba de Opções de Seleção
 
-![Lista Compacta de Itens Marcados aba de detalhes](../../../pt/images/menu-items/tags-list-all-tags-selection-options-tab.png)
+![Lista Compacta de Itens Marcados aba de detalhes](../../../pt/images/menu-items/tags-list-all-tags/03-tags-list-all-tags-selection-options-tab.png)
 
 - **Máximo de Itens** O número máximo de resultados a ser retornado.
 - **Campo de Filtro** Mostrar ou ocultar o Campo de Filtro usado para

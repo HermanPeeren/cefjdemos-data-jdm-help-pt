@@ -10,7 +10,7 @@ Esta tela exibirá quaisquer avisos relacionados às extensões que você instal
 
 ## Captura de Tela
 
-![Avisos de Informação](../../../pt/images/information/warnings.png)
+![Avisos de Informação](../../../pt/images/information/information-warnings/01-warnings.png)
 
 ## Barra de Ferramentas
 

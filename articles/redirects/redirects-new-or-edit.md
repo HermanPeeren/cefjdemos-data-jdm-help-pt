@@ -18,7 +18,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![Links de redirecionamento](../../../pt/images/redirects/redirects-edit.png)
+![Links de redirecionamento](../../../pt/images/redirects/redirects-new-or-edit/01-redirects-edit.png)
 
 ## Campos do Formulário
 

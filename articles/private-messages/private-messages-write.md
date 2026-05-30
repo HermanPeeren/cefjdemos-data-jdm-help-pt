@@ -17,7 +17,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![mensagens privadas escrever](../../../pt/images/private-messages/private-messages-write.png)
+![mensagens privadas escrever](../../../pt/images/private-messages/private-messages-write/01-private-messages-write.png)
 
 ## Campos do Formulário
 

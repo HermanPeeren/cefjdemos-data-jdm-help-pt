@@ -33,7 +33,7 @@ Para editar um item de menu Confirmar Solicitação existente:
 
 ## Captura de Tela
 
-![Detalhes da guia Solicitação de Confirmação de Privacidade do Item de Menu](../../../pt/images/menu-items/privacy-confirm-request-details-tab.png)
+![Detalhes da guia Solicitação de Confirmação de Privacidade do Item de Menu](../../../pt/images/menu-items/privacy-confirm-request/01-privacy-confirm-request-details-tab.png)
 
 Todos os campos de entrada do formulário são abordados em *Elementos Comuns*.
 

@@ -23,7 +23,7 @@ Alguns aspectos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![painel inicial](../../../pt/images/site/system-information-tab.png)
+![painel inicial](../../../pt/images/site/site-system-information/01-system-information-tab.png)
 
 ## Abas do Formulário
 
@@ -42,7 +42,7 @@ Alguns aspectos desta página são abordados em artigos de ajuda separados:
 
 ### Aba de Configurações do PHP
 
-![painel inicial](../../../pt/images/site/php-settings-tab.png)
+![painel inicial](../../../pt/images/site/site-system-information/02-php-settings-tab.png)
 
 Esta tela mostra informações sobre Configurações do PHP. Se alguma delas estiver destacada como incorreta, devem ser corrigidas.
 
@@ -66,19 +66,19 @@ Esta tela mostra informações sobre Configurações do PHP. Se alguma delas est
 
 ### Aba de Arquivo de Configuração
 
-![painel inicial](../../../pt/images/site/configuration-file-tab.png)
+![painel inicial](../../../pt/images/site/site-system-information/03-configuration-file-tab.png)
 
 Esta aba mostra o conteúdo do arquivo *configuration.php* atual do Joomla!, que está armazenado no diretório `path-to-joomla-root`. Este arquivo é criado automaticamente quando você instala o Joomla pela primeira vez e onde a maioria das mudanças da seção de Configuração Global do Joomla! é registrada. Observe que nenhuma das configurações pode ser alterada nesta página. Use a Configuração Global para ver mais informações sobre essas configurações e realizar alterações.
 
 ### Aba de Permissões de Pastas
 
-![painel inicial](../../../pt/images/site/folder-permissions-tab.png)
+![painel inicial](../../../pt/images/site/site-system-information/04-folder-permissions-tab.png)
 
 Esta aba mostra uma lista dos diretórios aos quais o servidor web deve ter acesso de escrita. Observe que todos os diretórios listados nesta página devem estar como **Graváveis**. Caso contrário, pode ser necessário alterar as permissões para poder instalar e usar o Joomla! com sucesso. O arquivo configuration.php está incluído e exibido como **Não Gravável**.
 
 ### Aba de Informações do PHP
 
-![painel inicial](../../../pt/images/site/php-information-tab.png)
+![painel inicial](../../../pt/images/site/site-system-information/05-php-information-tab.png)
 
 Esta aba exibe as configurações de configuração da linguagem de script do servidor PHP que o Joomla! usa, juntamente com todas as informações de sistema associadas que contribuem para a criação do servidor web. Este é o resultado de um script php.info integrado ao Joomla!.
 

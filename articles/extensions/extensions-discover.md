@@ -25,7 +25,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de tela
 
-![Lista de descoberta de extensões](../../../pt/images/extensions/discover-list.png)
+![Lista de descoberta de extensões](../../../pt/images/extensions/extensions-discover/01-discover-list.png)
 
 ## Cabeçalhos de Coluna
 

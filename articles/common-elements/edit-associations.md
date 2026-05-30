@@ -8,7 +8,7 @@ A aba Associações faz isso no formulário de edição de vários componentes: 
 
 ## Exemplo: Artigos: Editar Aba de Associações
 
-![Aba de edição de associações de artigo](../../../pt/images/common-elements/articles-edit-association-tab.png)
+![Aba de edição de associações de artigo](../../../pt/images/common-elements/edit-associations/01-articles-edit-association-tab.png)
 
 Nesta ilustração, um artigo foi criado em alemão. É o que está sendo editado. A lista de associações mostra os idiomas disponíveis além do alemão. Foi feita uma associação com o mesmo artigo em inglês. Esta pode ser Editada ou Removida. Associações com o mesmo artigo em outros idiomas podem ser feitas escolhendo um artigo já disponível ou criando um novo artigo.
 

@@ -14,7 +14,7 @@ A página *Modelos: Personalizar* é usada para editar o código-fonte de um mod
 
 As telas de Administrador e de Modelos de Site usam o mesmo layout. A tela de Modelo de Site está ilustrada aqui.
 
-![templates customize cassiopeia editor tab](../../../pt/images/templates/templates-customise-cassiopeia-editor-tab.png)
+![templates customize cassiopeia editor tab](../../../pt/images/templates/templates-customise/01-templates-customise-cassiopeia-editor-tab.png)
 
 ## Campos de Formulário
 
@@ -24,14 +24,14 @@ As telas de Administrador e de Modelos de Site usam o mesmo layout. A tela de Mo
 
 ### Aba Criar Substituições
 
-![modelos personalizar cassiopeia criar aba de substituições](../../../pt/images/templates/templates-customise-cassiopeia-create-overrides-tab.png)
+![modelos personalizar cassiopeia criar aba de substituições](../../../pt/images/templates/templates-customise/02-templates-customise-cassiopeia-create-overrides-tab.png)
 
 - Selecione um item para substituir. Itens marcados com um ícone de arquivo sólido se abrem para revelar uma lista de itens. Itens marcados com ícones de página aberta e preenchida sobrepostos criam uma substituição imediatamente sem solicitar confirmação. A substituição é colocada no local apropriado. Há uma mensagem de confirmação, por exemplo:
   *Substituição criada em /templates/cassiopeia/html/mod_whosonline*.
 
 ### Aba de Arquivos Atualizados
 
-![modelos personalizar cassiopeia aba atualizada](../../../pt/images/templates/templates-customise-cassiopeia-updated-files-tab.png)
+![modelos personalizar cassiopeia aba atualizada](../../../pt/images/templates/templates-customise/03-templates-customise-cassiopeia-updated-files-tab.png)
 
 Se não houver atualizações para o modelo desde que as substituições foram criadas, esta aba conterá uma mensagem simples:
 
@@ -43,7 +43,7 @@ Se houver atualizações, uma tabela mostrará uma lista de substituições que 
 
 ### Aba Descrição do Modelo
 
-![modelos personalizar cassiopeia aba de descrição do modelo](../../../pt/images/templates/templates-customise-cassiopeia-template-description-tab.png)
+![modelos personalizar cassiopeia aba de descrição do modelo](../../../pt/images/templates/templates-customise/04-templates-customise-cassiopeia-template-description-tab.png)
 
 - **Miniatura e Descrição** Informações sobre este modelo.
 

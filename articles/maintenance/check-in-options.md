@@ -18,7 +18,7 @@ Alguns aspectos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![Opções de check-in](../../../pt/images/maintenance/check-in-options.png)
+![Opções de check-in](../../../pt/images/maintenance/check-in-options/01-check-in-options.png)
 
 ## Dicas
 

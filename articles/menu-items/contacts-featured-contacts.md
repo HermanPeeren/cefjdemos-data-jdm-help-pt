@@ -34,13 +34,13 @@ Para editar um item de menu de Contatos em Destaque existente:
 
 ## Captura de Tela
 
-![Detalhes da Aba de Contatos em Destaque](../../../pt/images/menu-items/contacts-featured-contacts-details-tab.png)
+![Detalhes da Aba de Contatos em Destaque](../../../pt/images/menu-items/contacts-featured-contacts/01-contacts-featured-contacts-details-tab.png)
 
 ## Campos do Formulário
 
 ### Aba do Formulário
 
-![Aba do formulário de Contatos em Destaque do Item de Menu](../../../pt/images/menu-items/contacts-featured-contacts-form-tab.png)
+![Aba do formulário de Contatos em Destaque do Item de Menu](../../../pt/images/menu-items/contacts-featured-contacts/02-contacts-featured-contacts-form-tab.png)
 
 - **Tags** Mostrar ou ocultar as *Tags* do contato.
 - **Informações de Contato** Mostrar ou ocultar as *Informações de Contato* do contato.
@@ -55,7 +55,7 @@ Para editar um item de menu de Contatos em Destaque existente:
 
 As Opções de Email de Contato controlam a aparência do → *Formulário de Contato* se estiver ativado.
 
-![Aba de opções de email de Contatos em Destaque do Item de Menu](../../../pt/images/menu-items/contacts-featured-contacts-mail-options-tab.png)
+![Aba de opções de email de Contatos em Destaque do Item de Menu](../../../pt/images/menu-items/contacts-featured-contacts/03-contacts-featured-contacts-mail-options-tab.png)
 
 - **Formulário de Contato** Mostrar ou ocultar o *formulário de contato* do contato.
 - **Enviar Cópia ao Remetente** Mostrar ou ocultar a caixa de seleção para permitir que o Remetente envie uma cópia do email para si mesmo.

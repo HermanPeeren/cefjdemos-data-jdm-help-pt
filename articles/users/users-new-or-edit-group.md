@@ -15,7 +15,7 @@ A página *Usuários: Novo ou Editar Grupo* é usada para criar um novo Grupo de
 
 ## Captura de Tela
 
-![detalhes da nova guia de grupo de usuários](../../../pt/images/users/users-new-group-details-tab.png)
+![detalhes da nova guia de grupo de usuários](../../../pt/images/users/users-new-or-edit-group/01-users-new-group-details-tab.png)
 
 ## Detalhes do Grupo de Usuários
 

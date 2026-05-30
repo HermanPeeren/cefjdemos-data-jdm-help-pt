@@ -20,7 +20,7 @@ Mais Informações: [Guia para Iniciantes em Testes de Bugs no Joomla](https://b
 
 ## Captura de tela
 
-![Formulário de opções do Patchtester](../../../pt/images/joomla-patchtester/patchtester-options-github-repository-tab.png)
+![Formulário de opções do Patchtester](../../../pt/images/joomla-patchtester/patchtester-options/01-patchtester-options-github-repository-tab.png)
 
 ## Campos do Formulário
 
@@ -32,7 +32,7 @@ Mais Informações: [Guia para Iniciantes em Testes de Bugs no Joomla](https://b
 
 Você precisa de uma conta no GitHub e um Token do GitHub. Tudo gratuito - veja os detalhes na aba de Autenticação do GitHub.
 
-![Opções do Patchtester aba de autenticação do github](../../../pt/images/joomla-patchtester/patchtester-options-github-authentication-tab.png)
+![Opções do Patchtester aba de autenticação do github](../../../pt/images/joomla-patchtester/patchtester-options/02-patchtester-options-github-authentication-tab.png)
 
 - **Método de Autenticação do GitHub** Escolha o método Token. O método de
   Credenciais não funcionará a partir de setembro de 2020.
@@ -43,7 +43,7 @@ Você precisa de uma conta no GitHub e um Token do GitHub. Tudo gratuito - veja 
 Essas configurações são usadas para testes automatizados. Use os padrões para
 testes manuais.
 
-![Opções do Patchtester aba de configurações do servidor ci do github](../../../pt/images/joomla-patchtester/patchtester-options-ci-server-settings-tab.png)
+![Opções do Patchtester aba de configurações do servidor ci do github](../../../pt/images/joomla-patchtester/patchtester-options/03-patchtester-options-ci-server-settings-tab.png)
 
 - **Endereço do Servidor CI** Padrão: `https://ci.joomla.org`
 - **Alternar Integração CI** Padrão: Desligado

@@ -12,7 +12,7 @@ Todos os itens do menu têm um layout semelhante, mas alguns dos campos do formu
 
 ## Captura de Tela
 
-![guia de atribuição de módulo de item de menu](../../../pt/images/menu-items-common/menu-item-module-assignment.png)
+![guia de atribuição de módulo de item de menu](../../../pt/images/menu-items-common/menu-item-module-assignment/01-menu-item-module-assignment.png)
 
 ## Campos de Formulário
 

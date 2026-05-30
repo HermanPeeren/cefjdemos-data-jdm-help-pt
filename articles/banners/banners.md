@@ -22,7 +22,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![Lista de Banners](../../../pt/images/banners/banners-list.png)
+![Lista de Banners](../../../pt/images/banners/banners/01-banners-list.png)
 
 ## Cabeçalhos de Coluna
 

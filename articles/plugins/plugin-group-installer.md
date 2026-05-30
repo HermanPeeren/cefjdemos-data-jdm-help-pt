@@ -18,7 +18,7 @@ Este plugin permite que você instale pacotes do seu computador local.
 
 ### Instalador - Instalar da Web
 
-![Definir ordem da aba instalar da web](../../../en/images/plugins/plugin-group-installer-install-from-web-order.png)
+![Definir ordem da aba instalar da web](../../../en/images/plugins/plugin-group-installer/01-plugin-group-installer-install-from-web-order.png)
 
 - **Posição da Aba** Coloque a aba *Instalar da Web* primeiro ou por último.
 

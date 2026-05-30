@@ -37,7 +37,7 @@ Para editar um Item de Menu:
 
 ## Captura de Tela
 
-![Categoria de Item do Menu Blog](../../../pt/images/menu-items/articles-category-blog-details-tab.png)
+![Categoria de Item do Menu Blog](../../../pt/images/menu-items/articles-category-blog/01-articles-category-blog-details-tab.png)
 
 ## Campos do Formulário
 

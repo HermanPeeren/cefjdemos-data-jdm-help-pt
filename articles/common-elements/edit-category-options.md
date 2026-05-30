@@ -14,7 +14,7 @@ Diferentes componentes oferecem diferentes opções de layout na lista suspensa.
 ```
 [ToDo] Exemplos para mostrar mudanças na aparência com diferentes opções.
 
-![Aba de opções de edição de categoria de artigos](../../../pt/images/common-elements/articles-edit-category-options-tab.png)
+![Aba de opções de edição de categoria de artigos](../../../pt/images/common-elements/edit-category-options/01-articles-edit-category-options-tab.png)
 
 ## Aba de Opções
 

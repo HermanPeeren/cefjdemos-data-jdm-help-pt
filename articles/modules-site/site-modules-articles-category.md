@@ -27,7 +27,7 @@ Alguns elementos desta página são cobertos em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![guia do módulo de categoria de artigos](../../../pt/images/modules-site/modules-articles-category-module-tab.png)
+![guia do módulo de categoria de artigos](../../../pt/images/modules-site/site-modules-articles-category/01-modules-articles-category-module-tab.png)
 
 ## Campos do Formulário
 
@@ -53,7 +53,7 @@ Alguns elementos desta página são cobertos em artigos de Ajuda separados:
 
 ### Aba de Opções de Filtragem
 
-![opções de filtragem de categoria de artigos aba](../../../pt/images/modules-site/modules-articles-category-filtering-options-tab.png)
+![opções de filtragem de categoria de artigos aba](../../../pt/images/modules-site/site-modules-articles-category/02-modules-articles-category-filtering-options-tab.png)
 
 - **Artigos em Destaque** Mostrar ou ocultar ou selecionar Apenas Artigos em Destaque.
 - **Contagem** O número de itens a exibir. O valor padrão de 0
@@ -77,7 +77,7 @@ Alguns elementos desta página são cobertos em artigos de Ajuda separados:
 
 ### Aba de Opções de Ordenação
 
-![opções de ordenação de categoria de artigos aba](../../../pt/images/modules-site/modules-articles-category-ordering-options-tab.png)
+![opções de ordenação de categoria de artigos aba](../../../pt/images/modules-site/site-modules-articles-category/03-modules-articles-category-ordering-options-tab.png)
 
 - **Campo do Artigo para Ordenar Por** Selecione um campo da lista. A Ordenação
   em Destaque deve ser usada apenas quando a Opção de Filtragem para Artigos
@@ -86,7 +86,7 @@ Alguns elementos desta página são cobertos em artigos de Ajuda separados:
 
 ### Aba de Opções de Agrupamento
 
-![opções de agrupamento de categoria de artigos aba](../../../pt/images/modules-site/modules-articles-category-grouping-options-tab.png)
+![opções de agrupamento de categoria de artigos aba](../../../pt/images/modules-site/site-modules-articles-category/04-modules-articles-category-grouping-options-tab.png)
 
 - **Agrupamento de Artigos** Selecione um método de agrupamento de artigos da lista.
 - **Direção do Agrupamento** Selecione a direção da ordenação.
@@ -94,7 +94,7 @@ Alguns elementos desta página são cobertos em artigos de Ajuda separados:
 
 ### Aba de Opções de Exibição
 
-![opções de exibição de categoria de artigos aba](../../../pt/images/modules-site/modules-articles-category-display-options-tab.png)
+![opções de exibição de categoria de artigos aba](../../../pt/images/modules-site/site-modules-articles-category/05-modules-articles-category-display-options-tab.png)
 
 - **Títulos Vinculados** Mostrar títulos como links para artigos.
 - **Data** Mostrar ou ocultar a data do artigo.
