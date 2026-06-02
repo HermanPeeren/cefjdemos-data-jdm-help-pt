@@ -36,7 +36,7 @@ Para editar um Menu Item existente "Listar Todas as Categorias de Contato":
 
 ## Captura de tela
 
-![Item de menu Lista de Contatos Todas as Categorias árvore detalhes guia](../../../pt/images/menu-items/contacts-list-all-contact-categories/01-contacts-list-all-categories-tree-details-tab.png)
+![Item de menu Lista de Contatos Todas as Categorias árvore detalhes guia](../../../pt/images/menu-items/contacts-list-all-contact-categories/01-details-tab.png)
 
 ## Campos de Formulário
 
@@ -44,7 +44,7 @@ Para editar um Menu Item existente "Listar Todas as Categorias de Contato":
 
 As Opções de Categorias controlam a forma como as informações de categorias são exibidas no layout. Coisas que você pode modificar são:
 
-![Item de Menu Lista de Contatos Todas as Categorias aba das categorias em árvore](../../../pt/images/menu-items/contacts-list-all-contact-categories/02-contacts-list-all-categories-tree-categories-tab.png)
+![Item de Menu Lista de Contatos Todas as Categorias aba das categorias em árvore](../../../pt/images/menu-items/contacts-list-all-contact-categories/02-categories-tab.png)
 
 - **Descrição da Categoria de Nível Superior** Mostrar ou ocultar a descrição da categoria de nível superior ou, opcionalmente, substituir com o texto do campo de descrição encontrado no item de menu. Se usar Raiz como categoria de nível superior, o campo de descrição deve ser preenchido.
 - **Descrição Alternativa** Se você inserir algum texto neste campo, ele substituirá a Descrição da Categoria de Nível Superior, se ela existir.
@@ -57,7 +57,7 @@ As Opções de Categorias controlam a forma como as informações de categorias 
 
 As Opções de Exibição de Contato controlam a aparência do layout da lista.
 
-![Item de Menu Lista de Contatos Todas as Categorias aba de opções de exibição de contatos](../../../pt/images/menu-items/contacts-list-all-contact-categories/03-contacts-list-all-categories-tree-contact-display-options.png)
+![Item de Menu Lista de Contatos Todas as Categorias aba de opções de exibição de contatos](../../../pt/images/menu-items/contacts-list-all-contact-categories/03-contact-display-options.png)
 
 - **Categoria de Contato** Mostrar ou ocultar a visualização da Categoria de Contatos.
     - *Usar Global* Usar o valor padrão da tela de opções de contatos.
@@ -89,7 +89,7 @@ As Opções de Exibição de Contato controlam a aparência do layout da lista.
 
 ### Aba de Opções de Email
 
-![Item de Menu Lista de Contatos Todas as Categorias aba de opções de email](../../../pt/images/menu-items/contacts-list-all-contact-categories/04-contacts-list-all-categories-tree-mail-options-tab.png)
+![Item de Menu Lista de Contatos Todas as Categorias aba de opções de email](../../../pt/images/menu-items/contacts-list-all-contact-categories/04-mail-options-tab.png)
 
 - **Formulário de Contato** Mostrar ou ocultar o *formulário de contato* do contato.
 - **Enviar Cópia para o Remetente** Mostrar ou ocultar uma caixa de seleção para permitir que um Remetente envie uma cópia do email para si mesmo.

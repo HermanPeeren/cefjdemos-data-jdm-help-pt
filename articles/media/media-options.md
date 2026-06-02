@@ -18,7 +18,7 @@ Alguns aspectos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![Opções de Mídia](../../../pt/images/media/media-options/01-media-options.png)
+![Opções de Mídia](../../../pt/images/media/media-options/01-media-tab.png)
 
 ## Campos de Formulário
 

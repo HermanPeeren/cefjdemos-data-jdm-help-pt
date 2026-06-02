@@ -21,7 +21,7 @@ Alguns aspectos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![Aba de categoria de edição de categoria de feeds de notícias](../../../pt/images/news-feeds/news-feeds-new-or-edit-category/01-news-feeds-edit-category-category-tab.png)
+![Aba de categoria de edição de categoria de feeds de notícias](../../../pt/images/news-feeds/news-feeds-new-or-edit-category/01-category-tab.png)
 
 ## Campos do Formulário
 
@@ -31,7 +31,7 @@ Alguns aspectos desta página são abordados em artigos de ajuda separados:
 
 ### Aba de Opções
 
-![Edição de categoria de feeds de notícias aba de opções](../../../pt/images/news-feeds/news-feeds-new-or-edit-category/02-news-feeds-edit-category-options-tab.png)
+![Edição de categoria de feeds de notícias aba de opções](../../../pt/images/news-feeds/news-feeds-new-or-edit-category/02-options-tab.png)
 
 - **Layout** Selecione um layout das opções disponíveis.
 - **Imagem** Escolha uma imagem para ser exibida com essa categoria no Frontend.

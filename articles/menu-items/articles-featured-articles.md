@@ -36,7 +36,7 @@ Para editar um Item de Menu:
 
 ## Captura de tela
 
-![Detalhes da aba Artigos em Destaque do Item de Menu](../../../pt/images/menu-items/articles-featured-articles/01-articles-featured-details-tab.png)
+![Detalhes da aba Artigos em Destaque do Item de Menu](../../../pt/images/menu-items/articles-featured-articles/01-details-tab.png)
 
 ## Dicas
 

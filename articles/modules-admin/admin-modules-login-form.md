@@ -23,7 +23,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![módulos aba de módulo de formulário de login](../../../pt/images/modules-admin/admin-modules-login-form/01-modules-login-form-module-tab.png)
+![módulos aba de módulo de formulário de login](../../../pt/images/modules-admin/admin-modules-login-form/01-module-tab.png)
 
 ## Campos do Formulário
 

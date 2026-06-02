@@ -6,7 +6,7 @@ A aba *Módulos: Opções* é usada com pequenas variações em todos os formul�
 
 ## Captura de tela
 
-![Aba avançada dos módulos](../../../pt/images/modules/modules-options-tab/01-modules-custom-options-tab.png)
+![Aba avançada dos módulos](../../../pt/images/modules/modules-options-tab/01-options-tab.png)
 
 ## Campos do Formulário
 

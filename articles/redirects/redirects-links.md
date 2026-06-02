@@ -25,7 +25,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de tela
 
-![Redireciona links](../../../pt/images/redirects/redirects-links/01-redirects-links.png)
+![Redireciona links](../../../pt/images/redirects/redirects-links/01-links-list.png)
 
 ## Cabeçalhos de Colunas
 

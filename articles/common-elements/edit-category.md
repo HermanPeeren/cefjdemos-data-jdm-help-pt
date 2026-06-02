@@ -8,7 +8,7 @@ As categorias são usadas por Artigos, Banners, Contatos e outros componentes pa
 
 Esta captura de tela de exemplo utiliza o formulário Artigos: Editar Categoria.
 
-![Editar categoria aba de categoria](../../../pt/images/common-elements/edit-category/01-articles-edit-category-category-tab.png)
+![Editar categoria aba de categoria](../../../pt/images/common-elements/edit-category/01-category-tab.png)
 
 ## Campos de Formulário
 

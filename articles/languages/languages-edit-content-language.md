@@ -18,7 +18,7 @@ Alguns aspectos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![Detalhes da Aba de Edição do Idioma de Conteúdo](../../../pt/images/languages/languages-edit-content-language/01-languages-edit-content-language-details-tab.png)
+![Detalhes da Aba de Edição do Idioma de Conteúdo](../../../pt/images/languages/languages-edit-content-language/01-details-tab.png)
 
 ## Campos do Formulário
 
@@ -45,7 +45,7 @@ Alguns aspectos desta página são abordados em artigos de ajuda separados:
 
 ### Aba de Opções
 
-![Opções de idioma de edição de conteúdo na aba](../../../pt/images/languages/languages-edit-content-language/02-languages-edit-content-language-options-tab.png)
+![Opções de idioma de edição de conteúdo na aba](../../../pt/images/languages/languages-edit-content-language/02-options-tab.png)
 
 * O **Nome Personalizado do Site** pode ser diferente em diferentes idiomas!
 * A **Meta Descrição** deve ser diferente em diferentes idiomas!

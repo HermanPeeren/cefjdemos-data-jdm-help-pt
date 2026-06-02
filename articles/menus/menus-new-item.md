@@ -28,7 +28,7 @@ Alguns aspectos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![detalhes do item de menu](../../../pt/images/menu-items-common/menus-new-item/01-menu-item-details.png)
+![detalhes do item de menu](../../../pt/images/menus/menus-new-item/01-details-tab.png)
 
 ## Campos do Formulário
 

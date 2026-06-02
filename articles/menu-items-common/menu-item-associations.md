@@ -15,7 +15,7 @@ Se o idioma do item do menu estiver definido como *Todos*, esta página mostrar�
 
 ## Captura de Tela
 
-![aba de associações de itens do menu](../../../pt/images/menu-items-common/menu-item-associations/01-menu-item-associations.png)
+![aba de associações de itens do menu](../../../pt/images/menu-items-common/menu-item-associations/01-associations-tab.png)
 
 ## Campos do Formulário
 

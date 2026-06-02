@@ -10,7 +10,7 @@ Os Metadados do Item também estão incluídos na aba de Publicação. Estes tê
 
 A aba Publicação de Artigos:
 
-![A aba de edição de publicação de artigos](../../../pt/images/common-elements/edit-publishing/01-articles-edit-publishing-tab.png)
+![A aba de edição de publicação de artigos](../../../pt/images/common-elements/edit-publishing/01-publishing-tab.png)
 
 A maioria dos campos do formulário tem valores padrão que permitem salvar o item. Você pode desejar tomar ações apropriadas para os seguintes campos:
 

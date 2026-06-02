@@ -19,7 +19,7 @@ Alguns aspectos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![Banners editar cliente](../../../pt/images/banners/banners-edit-client/01-banners-edit-client-details-tab.png)
+![Banners editar cliente](../../../pt/images/banners/banners-edit-client/01-details-tab.png)
 
 ## Campos do Formulário
 
@@ -49,7 +49,7 @@ Alguns aspectos desta página são abordados em artigos de ajuda separados:
 
 ### Aba de Metadados
 
-![Aba de metadados de edição de cliente de banners](../../../pt/images/banners/banners-edit-client/02-banners-edit-client-metadata-tab.png)
+![Aba de metadados de edição de cliente de banners](../../../pt/images/banners/banners-edit-client/02-metadata-tab.png)
 
 - **Palavras-chave** Entrada opcional para palavras-chave. Devem ser inseridas separadas
   por vírgulas (por exemplo, "gatos, cães, animais de estimação") e podem ser inseridas em

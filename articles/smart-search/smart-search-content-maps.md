@@ -35,7 +35,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![mapas de conteúdo de pesquisa inteligente](../../../pt/images/smart-search/smart-search-content-maps/01-smart-search-content-maps.png)
+![mapas de conteúdo de pesquisa inteligente](../../../pt/images/smart-search/smart-search-content-maps/01-content-maps.png)
 
 ## Cabeçalhos de Colunas
 

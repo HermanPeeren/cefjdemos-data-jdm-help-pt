@@ -22,7 +22,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![Lista de estilos de templates do site](../../../pt/images/templates/templates-styles/01-templates-site-styles-list.png)
+![Lista de estilos de templates do site](../../../pt/images/templates/templates-styles/01-styles-list.png)
 
 *Traduzido por openai.com*
 

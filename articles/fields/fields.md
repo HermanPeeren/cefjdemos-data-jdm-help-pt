@@ -37,7 +37,7 @@ Alguns elementos desta página são cobertos em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![Lista de campos de artigos](../../../pt/images/fields/fields/01-articles-fields-list.png)
+![Lista de campos de artigos](../../../pt/images/fields/fields/01-fields-list.png)
 
 Existem 16 tipos de campos disponíveis, cada um implementado como um plugin. 
 Mais tipos provavelmente estarão disponíveis no futuro.

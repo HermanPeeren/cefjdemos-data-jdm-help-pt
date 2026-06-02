@@ -19,7 +19,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![consentimentos de privacidade](../../../pt/images/privacy/privacy-consents/01-privacy-consents.png)
+![consentimentos de privacidade](../../../pt/images/privacy/privacy-consents/01-consents-list.png)
 
 ## Cabeçalhos de Coluna
 

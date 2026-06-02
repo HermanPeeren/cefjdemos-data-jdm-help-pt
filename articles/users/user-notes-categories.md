@@ -19,7 +19,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de tela
 
-![lista de notas dos usuários](../../../pt/images/users/user-notes-categories/01-users-user-notes-categories-list.png)
+![lista de notas dos usuários](../../../pt/images/users/user-notes-categories/01-categories-list.png)
 
 *Traduzido por openai.com*
 

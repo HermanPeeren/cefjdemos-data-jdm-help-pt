@@ -60,7 +60,7 @@ Parâmetros para todos os campos:
 
 ### Aba de Opções
 
-![Opções de edição de campo de artigos](../../../pt/images/fields/fields-edit/02-articles-edit-field-options-tab.png)
+![Opções de edição de campo de artigos](../../../pt/images/fields/fields-edit/02-options-tab.png)
 
 #### Opções de Formulário
 

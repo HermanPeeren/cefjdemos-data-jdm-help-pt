@@ -22,7 +22,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![edição de filtro de pesquisa inteligente](../../../pt/images/smart-search/smart-search-new-or-edit-filter/01-smart-search-edit-filter.png)
+![edição de filtro de pesquisa inteligente](../../../pt/images/smart-search/smart-search-new-or-edit-filter/01-edit-filter.png)
 
 ## Campos do Formulário
 
@@ -43,7 +43,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Aba de Opções
 
-![opções de filtro de edição de pesquisa inteligente](../../../pt/images/smart-search/smart-search-new-or-edit-filter/02-smart-search-edit-filter-options-tab.png)
+![opções de filtro de edição de pesquisa inteligente](../../../pt/images/smart-search/smart-search-new-or-edit-filter/02-options-tab.png)
 
 ### Painel de Publicação
 

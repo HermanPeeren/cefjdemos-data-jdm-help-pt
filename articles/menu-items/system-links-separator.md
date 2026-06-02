@@ -31,7 +31,7 @@ Para editar um item de menu Separador existente:
 
 ## Captura de Tela
 
-![Alias do Item do Menu](../../../pt/images/menu-items/system-links-separator/01-system-links-separator-details-tab.png)
+![Alias do Item do Menu](../../../pt/images/menu-items/system-links-separator/01-details-tab.png)
 
 Todos os campos de entrada do formulário são abordados em *Elementos Comuns*.
 

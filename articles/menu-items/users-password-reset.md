@@ -33,7 +33,7 @@ Para editar um item de menu *Redefinição de Senha* existente:
 
 ## Captura de Tela
 
-![Aba de detalhes de redefinição de senha](../../../pt/images/menu-items/users-password-reset/01-users-password-reset-details-tab.png)
+![Aba de detalhes de redefinição de senha](../../../pt/images/menu-items/users-password-reset/01-details-tab.png)
 
 Todos os campos de entrada do formulário estão cobertos nos *Elementos Comuns*.
 

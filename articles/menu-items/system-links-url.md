@@ -31,7 +31,7 @@ Para editar um item de menu de URL Externa existente:
 
 ## Captura de tela
 
-![Apelido do Item de Menu](../../../pt/images/menu-items/system-links-url/01-system-links-url-details-tab.png)
+![Apelido do Item de Menu](../../../pt/images/menu-items/system-links-url/01-details-tab.png)
 
 Todos os campos de entrada do formulário são abordados nos *Elementos Comuns*.
 

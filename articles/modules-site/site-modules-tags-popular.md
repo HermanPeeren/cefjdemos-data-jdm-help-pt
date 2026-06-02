@@ -26,7 +26,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![guia do módulo de tags populares](../../../pt/images/modules-site/site-modules-tags-popular/01-modules-tags-popular-module-tab.png)
+![guia do módulo de tags populares](../../../pt/images/modules-site/site-modules-tags-popular/01-module-tab.png)
 
 ## Campos do Formulário
 

@@ -11,7 +11,7 @@ A página *Pesquisa Inteligente: Análise dos Termos de Pesquisa* exibe uma list
 
 ## Captura de Tela
 
-![análise de termos de pesquisa de busca inteligente](../../../pt/images/smart-search/smart-search-search-term-analysis/01-smart-search-search-term-analysis.png)
+![análise de termos de pesquisa de busca inteligente](../../../pt/images/smart-search/smart-search-search-term-analysis/01-search-term-analysis.png)
 
 ## Colunas
 

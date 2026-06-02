@@ -25,7 +25,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de tela
 
-![aba do módulo de status multilíngue de módulos](../../../pt/images/modules-admin/admin-modules-popular-articles/01-modules-popular-articles-module-tab.png)
+![aba do módulo de status multilíngue de módulos](../../../pt/images/modules-admin/admin-modules-popular-articles/01-module-tab.png)
 
 ## Campos do Formulário
 

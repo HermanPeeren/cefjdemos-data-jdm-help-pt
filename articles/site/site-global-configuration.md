@@ -20,7 +20,7 @@ Alguns aspectos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![guia de configuração global do site](../../../pt/images/site/site-global-configuration/01-global-configuration-site-tab.png)
+![guia de configuração global do site](../../../pt/images/site/site-global-configuration/01-site-tab.png)
 
 ## Campos de Formulário
 
@@ -76,7 +76,7 @@ Alguns aspectos desta página são abordados em artigos de ajuda separados:
 
 ### Aba Sistema
 
-![imagem da aba de configuração global do sistema](../../../pt/images/site/site-global-configuration/02-global-configuration-system-tab.png)
+![imagem da aba de configuração global do sistema](../../../pt/images/site/site-global-configuration/02-system-tab.png)
 
 #### Painel de Debug
 
@@ -110,7 +110,7 @@ Alguns aspectos desta página são abordados em artigos de ajuda separados:
 
 ### Aba Servidor
 
-![imagem da aba de configuração global do servidor](../../../pt/images/site/site-global-configuration/03-global-configuration-server-tab.png)
+![imagem da aba de configuração global do servidor](../../../pt/images/site/site-global-configuration/03-server-tab.png)
 
 #### Painel do Servidor
 
@@ -181,7 +181,7 @@ Alguns aspectos desta página são abordados em artigos de ajuda separados:
 
 ### Aba de Registro
 
-![imagem da aba de configuração global de registro](../../../pt/images/site/site-global-configuration/04-global-configuration-logging-tab.png)
+![imagem da aba de configuração global de registro](../../../pt/images/site/site-global-configuration/04-logging-tab.png)
 
 #### Painel de Registro
 
@@ -197,7 +197,7 @@ Alguns aspectos desta página são abordados em artigos de ajuda separados:
 
 ### Aba Filtros de Texto
 
-![imagem da aba de configuração global de filtros de texto](../../../pt/images/site/site-global-configuration/05-global-configuration-text-filters-tab.png)
+![imagem da aba de configuração global de filtros de texto](../../../pt/images/site/site-global-configuration/05-text-filters-tab.png)
 
 Essas configurações de filtro de texto serão aplicadas a todos os campos do editor de texto submetidos pelos usuários nos grupos selecionados.
 

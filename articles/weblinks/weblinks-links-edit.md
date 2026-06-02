@@ -20,7 +20,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![editar link da web aba de link da web](../../../pt/images/weblinks/weblinks-links-edit/01-web-link-edit-web-link-tab.png)
+![editar link da web aba de link da web](../../../pt/images/weblinks/weblinks-links-edit/01-edit-web-link-tab.png)
 
 ## Campos do Formulário
 
@@ -31,7 +31,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ### Aba Imagens
 
-![aba de edição de imagens do link da web](../../../pt/images/weblinks/weblinks-links-edit/02-web-link-edit-web-link-images-tab.png)
+![aba de edição de imagens do link da web](../../../pt/images/weblinks/weblinks-links-edit/02-images-tab.png)
 
 - **Primeira Imagem** Clique em Selecionar para escolher uma imagem a ser exibida com este item na interface.
 - **Float da Imagem** Onde posicionar a imagem em relação ao texto na página.
@@ -44,7 +44,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ### Aba de Publicação
 
-![aba de edição de publicação do link da web](../../../pt/images/weblinks/weblinks-links-edit/03-web-link-edit-web-link-publishing-tab.png)
+![aba de edição de publicação do link da web](../../../pt/images/weblinks/weblinks-links-edit/03-publishing-tab.png)
 
 - **Iniciar Publicação** Data e hora para começar a publicação. Use este campo se você deseja inserir conteúdo com antecedência e publicá-lo automaticamente em um horário futuro.
 - **Finalizar Publicação** Data e hora para finalizar a publicação. Use este campo se você deseja que o conteúdo seja alterado automaticamente para o estado Não Publicado em um horário futuro (por exemplo, quando não for mais aplicável).
@@ -69,7 +69,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ### Aba Opções
 
-![aba de edição de opções do link da web](../../../pt/images/weblinks/weblinks-links-edit/04-web-link-edit-web-link-options-tab.png)
+![aba de edição de opções do link da web](../../../pt/images/weblinks/weblinks-links-edit/04-options-tab.png)
 
 - **Destino** Como abrir o link. As opções são:
   - Abrir na janela principal. Abrir o link na janela atual do navegador, permitindo a navegação Avançar e Voltar.

@@ -34,7 +34,7 @@ Para editar uma Categoria existente:
 
 ## Captura de Tela
 
-![Captura de tela de edição de categoria](../../../pt/images/articles/articles-edit-category/01-articles-edit-category-category-tab.png)
+![Captura de tela de edição de categoria](../../../pt/images/articles/articles-edit-category/01-category-tab.png)
 
 ## Campos do Formulário
 

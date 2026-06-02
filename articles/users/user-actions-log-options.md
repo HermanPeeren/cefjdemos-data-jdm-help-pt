@@ -20,7 +20,7 @@ Para acessar esta tela:
 
 ## Captura de Tela
 
-![log de ações do usuário aba de opções](../../../pt/images/users/user-actions-log-options/01-user-actions-log-options-options-tab.png)
+![log de ações do usuário aba de opções](../../../pt/images/users/user-actions-log-options/01-options-tab.png)
 
 ## Campos do Formulário
 

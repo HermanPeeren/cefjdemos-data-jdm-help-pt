@@ -26,7 +26,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de tela
 
-![módulo de menu do administrador de módulos](../../../pt/images/modules-admin/admin-modules-administrator-menu/01-modules-administrator-menu-module-tab.png)
+![módulo de menu do administrador de módulos](../../../pt/images/modules-admin/admin-modules-administrator-menu/01-module-tab.png)
 
 ## Campos do Formulário
 

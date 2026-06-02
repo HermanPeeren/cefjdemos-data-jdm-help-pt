@@ -26,7 +26,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![guia módulo personalizado](../../../pt/images/modules-site/site-modules-custom/01-modules-custom-module-tab.png)
+![guia módulo personalizado](../../../pt/images/modules-site/site-modules-custom/01-module-tab.png)
 
 ## Campos do Formulário
 

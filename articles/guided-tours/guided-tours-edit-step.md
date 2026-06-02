@@ -20,7 +20,7 @@ Alguns aspectos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de tela
 
-![Edição de etapa dos tours guiados](../../../pt/images/guided-tours/guided-tours-edit-step/01-guided-tours-edit-step.png)
+![Edição de etapa dos tours guiados](../../../pt/images/guided-tours/guided-tours-edit-step/01-edit-step-tab.png)
 
 ## Campos de Formulário
 
@@ -76,7 +76,7 @@ dessa chave para o idioma do usuário.
 
 ### Aba de Opções
 
-![Guia de edição de opção da etapa em tours guiados](../../../pt/images/guided-tours/guided-tours-edit-step/02-guided-tours-edit-step-options-tab.png)
+![Guia de edição de opção da etapa em tours guiados](../../../pt/images/guided-tours/guided-tours-edit-step/02-options-tab.png)
 
 
 ## Dicas

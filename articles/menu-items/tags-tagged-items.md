@@ -21,13 +21,13 @@ Para editar um item de menu Itens Marcados existente:
 
 ## Captura de Tela
 
-![Aba de detalhes de Itens Marcados](../../../pt/images/menu-items/tags-tagged-items/01-tags-tagged-items-details-tab.png)
+![Aba de detalhes de Itens Marcados](../../../pt/images/menu-items/tags-tagged-items/01-details-tab.png)
 
 ## Campos do Formulário
 
 ### Aba Opções de Tag
 
-![Aba de detalhes de itens marcados](../../../pt/images/menu-items/tags-tagged-items/02-tags-tagged-items-tag-options-tab.png)
+![Aba de detalhes de itens marcados](../../../pt/images/menu-items/tags-tagged-items/02-tag-options-tab.png)
 
 - **Nome da Tag** Mostrar ou ocultar o nome da tag para um layout com uma tag.
 - **Imagem da Tag** Mostrar ou ocultar a imagem da tag para um layout com uma tag.
@@ -44,7 +44,7 @@ Para editar um item de menu Itens Marcados existente:
 
 ### Aba Opções de Item
 
-![Aba de detalhes de itens marcados](../../../pt/images/menu-items/tags-tagged-items/03-tags-tagged-items-item-options-tab.png)
+![Aba de detalhes de itens marcados](../../../pt/images/menu-items/tags-tagged-items/03-item-options-tab.png)
 
 - **Imagem do Item** Mostrar ou ocultar a imagem de cada item.
 - **Descrição do Item** Mostrar ou ocultar a descrição de cada item na lista.
@@ -54,7 +54,7 @@ Para editar um item de menu Itens Marcados existente:
 
 ### Aba Opções de Paginação
 
-![Aba de detalhes de itens marcados](../../../pt/images/menu-items/tags-tagged-items/04-tags-tagged-items-pagination-options-tab.png)
+![Aba de detalhes de itens marcados](../../../pt/images/menu-items/tags-tagged-items/04-pagination-options-tab.png)
 
 - **Exibição de Seleção** Mostrar ou ocultar o controle \# que permite ao usuário 
   selecionar o número de itens a serem mostrados na lista. Observe que, se você tiver um 
@@ -68,7 +68,7 @@ Para editar um item de menu Itens Marcados existente:
 
 ### Aba Opções de Seleção de Item
 
-![Aba de detalhes de itens marcados](../../../pt/images/menu-items/tags-tagged-items/05-tags-tagged-items-item-selection-options-tab.png)
+![Aba de detalhes de itens marcados](../../../pt/images/menu-items/tags-tagged-items/05-item-selection-options-tab.png)
 
 - **Tipo de Correspondência** "Todas" retornará itens que possuem todas as tags. "Qualquer"
   retornará itens que possuem pelo menos uma das tags.

@@ -4,7 +4,7 @@
 
 Para obter ajuda com uma página específica do administrador, dentro da interface do administrador do Joomla, você pode selecionar o botão da barra de ferramentas **Ajuda** para obter mais informações sobre a página. Ele está localizado à direita da Barra de Ferramentas, logo abaixo da Barra de Títulos. Exemplo:
 
-![barra de ferramentas de ajuda](../../../pt/images/help-screens/start-here/01-start-here-top-bars.png)
+![barra de ferramentas de ajuda](../../../pt/images/help-screens/start-here/01-top-bars.png)
 
 Um diálogo modal aparecerá no meio da tela contendo informações de Ajuda específicas para essa página.
 

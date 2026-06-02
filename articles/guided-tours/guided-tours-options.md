@@ -19,7 +19,7 @@ A página *Passeios Guiados: Opções* é abordada em artigos de Ajuda separados
 
 ## Captura de Tela
 
-![Opções de passeios guiados](../../../pt/images/guided-tours/guided-tours-options/01-guided-tours-options.png)
+![Opções de passeios guiados](../../../pt/images/guided-tours/guided-tours-options/01-guided-tours-tab.png)
 
 Os itens na aba de Passeios Guiados são bem explicados na Ajuda Inline.
 

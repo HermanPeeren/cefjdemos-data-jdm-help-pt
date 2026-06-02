@@ -18,7 +18,7 @@ Alguns aspectos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![Aba de preferências das opções do instalador](../../../pt/images/extensions/installer-options/01-installer-options-preferences-tab.png)
+![Aba de preferências das opções do instalador](../../../pt/images/extensions/installer-options/01-preferences-tab.png)
 
 ## Campos do Formulário
 

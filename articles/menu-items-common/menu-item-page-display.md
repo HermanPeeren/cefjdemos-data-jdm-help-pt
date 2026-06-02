@@ -12,7 +12,7 @@ Todos os itens do menu têm um layout similar, mas alguns dos campos do formulá
 
 ## Captura de Tela
 
-![menu item page display tab](../../../pt/images/menu-items-common/menu-item-page-display/01-menu-item-page-display.png)
+![menu item page display tab](../../../pt/images/menu-items-common/menu-item-page-display/01-page-display-tab.png)
 
 ## Campos do Formulário
 

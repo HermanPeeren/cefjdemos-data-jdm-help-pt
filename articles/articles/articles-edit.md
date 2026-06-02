@@ -30,7 +30,7 @@ Painel Inicial.
 
 ## Captura de Tela
 
-![Captura de tela de edição de artigos](../../../pt/images/articles/articles-edit/01-articles-edit-content-tab.png)
+![Captura de tela de edição de artigos](../../../pt/images/articles/articles-edit/01-content-tab.png)
 
 
 ## Campos do Formulário

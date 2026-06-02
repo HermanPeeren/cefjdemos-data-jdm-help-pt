@@ -35,13 +35,13 @@ Para editar um item de menu existente de Listar Fontes de Notícias em uma Categ
 
 ## Captura de tela
 
-![Lista de Itens do Menu Feeds de Notícias na guia de detalhes de uma Categoria](../../../pt/images/menu-items/news-feeds-list-news-feeds-in-a-category/01-news-feeds-list-newsfeeds-in-a-category-details-tab.png)
+![Lista de Itens do Menu Feeds de Notícias na guia de detalhes de uma Categoria](../../../pt/images/menu-items/news-feeds-list-news-feeds-in-a-category/01-details-tab.png)
 
 ## Campos do Formulário
 
 ### Aba de Opções de Exibição dos Feeds
 
-![Aba de detalhes dos itens de menu em Lista de Feeds de Notícias em uma Categoria](../../../pt/images/menu-items/news-feeds-list-news-feeds-in-a-category/02-news-feeds-list-newfeeds-in-a-category-feed-display-options-tab.png)
+![Aba de detalhes dos itens de menu em Lista de Feeds de Notícias em uma Categoria](../../../pt/images/menu-items/news-feeds-list-news-feeds-in-a-category/02-feed-display-options-tab.png)
 
 - **Imagem do Feed** Mostrar ou ocultar a imagem dos Feeds de Notícias.
 - **Descrição do Feed** Mostrar ou ocultar a descrição do Feed de Notícias.

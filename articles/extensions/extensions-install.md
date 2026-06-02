@@ -47,7 +47,7 @@ Apenas um método é necessário para instalar uma determinada Extensão. O proc
 
 ## Aba Enviar Arquivo do Pacote
 
-![Extensão instalar aba de enviar arquivo do pacote](../../../pt/images/extensions/extensions-install/01-install-upload-package-file.png)
+![Extensão instalar aba de enviar arquivo do pacote](../../../pt/images/extensions/extensions-install/01-upload-package-file.png)
 
 - Arraste e solte ou navegue até o local onde você baixou o arquivo de
   arquivo da extensão.

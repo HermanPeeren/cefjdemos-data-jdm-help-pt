@@ -19,7 +19,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de tela
 
-![Opções de feeds de notícias aba de feed de notícias](../../../pt/images/news-feeds/news-feed-options/01-news-feeds-options-news-feed-tab.png)
+![Opções de feeds de notícias aba de feed de notícias](../../../pt/images/news-feeds/news-feed-options/01-news-feed-tab.png)
 
 ## Campos do Formulário
 
@@ -50,7 +50,7 @@ Essas configurações se aplicam a todos os Feeds de Notícias, a menos que seja
 
 ### Aba de Categoria
 
-![Opções de categoria de feeds de notícias](../../../pt/images/news-feeds/news-feed-options/02-news-feeds-options-category-tab.png)
+![Opções de categoria de feeds de notícias](../../../pt/images/news-feeds/news-feed-options/02-category-tab.png)
 
 - **Escolha um layout** Selecione Blog, Lista ou um layout definido pelo usuário para mostrar 
   por padrão quando um link de Categoria for selecionado. 
@@ -69,7 +69,7 @@ Essas configurações se aplicam a todos os Feeds de Notícias, a menos que seja
 
 ### Aba de Categorias
 
-![Opções de categorias de feeds de notícias](../../../pt/images/news-feeds/news-feed-options/03-news-feeds-options-categories-tab.png)
+![Opções de categorias de feeds de notícias](../../../pt/images/news-feeds/news-feed-options/03-categories-tab.png)
 
 - **Descrição da Categoria de Nível Superior** Mostrar ou ocultar a descrição 
   da categoria de nível superior.
@@ -81,7 +81,7 @@ Essas configurações se aplicam a todos os Feeds de Notícias, a menos que seja
 
 ### Aba de Layouts de Lista
 
-![Opções de layouts de lista de feeds de notícias](../../../pt/images/news-feeds/news-feed-options/04-news-feeds-options-list-layouts-tab.png)
+![Opções de layouts de lista de feeds de notícias](../../../pt/images/news-feeds/news-feed-options/04-list-layouts-tab.png)
 
 - **Campo de Filtro** O Campo de Filtro cria um campo de texto onde o usuário
   pode inserir um critério para filtrar os artigos mostrados na lista.
@@ -103,7 +103,7 @@ Essas configurações se aplicam a todos os Feeds de Notícias, a menos que seja
 
 ### Aba de Integração
 
-![Opções de integração de feeds de notícias](../../../pt/images/news-feeds/news-feed-options/05-news-feeds-options-integration-tab.png)
+![Opções de integração de feeds de notícias](../../../pt/images/news-feeds/news-feed-options/05-integration-tab.png)
 
 - **Remover IDs dos URLs** Se mostrar ou não o ID do banco de dados de um
   feed de notícias em um link.

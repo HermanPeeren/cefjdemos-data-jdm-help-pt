@@ -6,7 +6,7 @@ Os plugins deste grupo são usados para login padrão de usuários nas interface
 
 ## Autenticação - Cookie
 
-![plugin de autenticação por cookie](../../../en/images/plugins/plugin-group-authentication/01-plugin-group-authentication-cookie.png)
+![plugin de autenticação por cookie](../../../en/images/plugins/plugin-group-authentication/01-authentication-cookie-plugin-tab.png)
 
 - **Tempo de Vida do Cookie** O número de dias até que o cookie de autenticação expire. Outros fatores podem causar sua expiração antes disso. Durações mais longas são menos seguras.
 - **Comprimento da Chave** O comprimento da chave usada para criptografar o cookie. Comprimentos mais longos são mais seguros, mas podem reduzir o desempenho.
@@ -19,7 +19,7 @@ Este plugin processa o método padrão de Autenticação de Usuário no Joomla. 
 
 Este plugin processa a autenticação de usuários contra um servidor LDAP.
 
-![plugin de autenticação ldap](../../../en/images/plugins/plugin-group-authentication/02-plugin-group-authentication-ldap.png)
+![plugin de autenticação ldap](../../../en/images/plugins/plugin-group-authentication/02-authentication-ldap-plugin-tab.png)
 
 - **Host** A URL do host. Por exemplo, `openldap.mycompany.org`.
 - **Porta** O número da porta. O padrão é 389.

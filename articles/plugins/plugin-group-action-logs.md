@@ -10,7 +10,7 @@ Há apenas um plugin neste grupo!
 
 O plugin *Registro de Ações - Joomla* registra as ações dos usuários no site para as extensões principais do Joomla, para que possam ser revisadas, se necessário. Se este plugin estiver ativado, as ações mais recentes aparecem em um módulo no Painel Inicial:
 
-![Painel inicial com painel das ações mais recentes](../../../en/images/plugins/plugin-group-action-logs/01-plugins-user-actions-log-latest-actions.png)
+![Painel inicial com painel das ações mais recentes](../../../en/images/plugins/plugin-group-action-logs/01-latest-actions.png)
 
 Se o plugin estiver desativado, o módulo do Painel Inicial não muda. Ele exibe as ações mais recentemente registradas.
 

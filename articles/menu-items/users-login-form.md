@@ -33,13 +33,13 @@ Para editar um item de menu Formulário de Login existente:
 
 ## Captura de Tela
 
-![Aba de detalhes do formulário de login](../../../pt/images/menu-items/users-login-form/01-users-login-form-details-tab.png)
+![Aba de detalhes do formulário de login](../../../pt/images/menu-items/users-login-form/01-details-tab.png)
 
 ## Campos do Formulário
 
 ### Aba Opções
 
-![Aba de detalhes do formulário de login](../../../pt/images/menu-items/users-login-form/02-users-login-form-options-tab.png)
+![Aba de detalhes do formulário de login](../../../pt/images/menu-items/users-login-form/02-options-tab.png)
 
 #### Painel de Login
 

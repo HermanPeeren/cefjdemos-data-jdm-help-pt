@@ -4,7 +4,7 @@
 
 ### Usuário - Criador de Contato
 
-![Formulário criador de contato do usuário](../../../en/images/plugins/plugin-group-user/01-plugin-group-user-contact-creator.png)
+![Formulário criador de contato do usuário](../../../en/images/plugins/plugin-group-user/01-contact-creator.png)
 
 - **Página Web Automática** Uma string formatada para gerar automaticamente a página web de um contato. [name] é substituído pelo nome, [username] é substituído pelo nome de usuário, [userid] é substituído pelo ID do usuário e [email] é substituído pelo e-mail.
 - **Categoria** Categoria para atribuir aos contatos por padrão.
@@ -14,13 +14,13 @@
 
 Permite o gerenciamento de tokens de segurança usados para autenticação no aplicativo API do Joomla (acesso remoto ao site). Esses tokens são estritamente pessoais. Você pode visualizar seu próprio token, mas só pode desativar ou redefinir tokens de outros usuários.
 
-![Formulário de token de API do Joomla do usuário](../../../en/images/plugins/plugin-group-user/02-plugin-group-user-joomla-api-token.png)
+![Formulário de token de API do Joomla do usuário](../../../en/images/plugins/plugin-group-user/02-joomla-api-token.png)
 
 - **Grupos de Usuários Permitidos** Selecione um ou mais para permitir que um grupo use Tokens Joomla para autenticar no aplicativo API do Joomla.
 
 ### Usuário - Joomla!
 
-![Formulário Joomla do usuário](../../../en/images/plugins/plugin-group-user/03-plugin-group-user-joomla.png)
+![Formulário Joomla do usuário](../../../en/images/plugins/plugin-group-user/03-joomla.png)
 
 - **Criar Usuários Automaticamente** Se deseja ou não criar automaticamente usuários registrados do Joomla, sempre que possível. O padrão é *Sim*.
 - **Enviar E-mail de Notificação para o Usuário** Quando um administrador cria uma conta de usuário, isto determina se um e-mail, contendo o nome de usuário e a senha, é enviado ao usuário.
@@ -34,7 +34,7 @@ Este plugin adiciona capacidade de perfil de usuário a um site. Usuários do si
 - **Opcional** O campo é visível nos profis de usuário, mas é opcional e os usuários não precisam preenchê-lo.
 - **Desativado** O campo é desativado e não é visível nos perfis de usuário.
 
-![Formulário de perfil do usuário](../../../en/images/plugins/plugin-group-user/04-plugin-group-user-profile.png)
+![Formulário de perfil do usuário](../../../en/images/plugins/plugin-group-user/04-profile.png)
 
 - **Todos os campos** As três opções estão disponíveis, exceto para o campo de Termos de Serviço, que oferece a escolha entre *Obrigatório* e *Desativado*.
 
@@ -42,7 +42,7 @@ Este plugin adiciona capacidade de perfil de usuário a um site. Usuários do si
 
 Este plugin permite a coleta do consentimento do usuário aos termos e condições do site.
 
-![Formulário de termos e condições do usuário](../../../en/images/plugins/plugin-group-user/05-plugin-group-user-terms-and-conditions.png)
+![Formulário de termos e condições do usuário](../../../en/images/plugins/plugin-group-user/05-terms-and-conditions.png)
 
 - **Termos & Condições Resumidos** Permite a entrada de um resumo dos Termos & Condições ou o uso do padrão de idioma.
 - **Artigo de Termos & Condições** Selecione ou Crie um artigo para Termos & Condições para vincular ao formulário de um usuário.

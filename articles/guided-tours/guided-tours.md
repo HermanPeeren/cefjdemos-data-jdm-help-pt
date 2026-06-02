@@ -24,7 +24,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de tela
 
-![Lista de visitas guiadas](../../../pt/images/guided-tours/guided-tours/01-guided-tours-list.png)
+![Lista de visitas guiadas](../../../pt/images/guided-tours/guided-tours/01-tours-list.png)
 
 ## Dicas
 

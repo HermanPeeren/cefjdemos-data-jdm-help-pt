@@ -19,7 +19,7 @@ Alguns aspectos desta página são cobertos em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![verificação global de manutenção](../../../pt/images/maintenance/maintenance-global-check-in/01-maintenance-global-check-in.png)
+![verificação global de manutenção](../../../pt/images/maintenance/maintenance-global-check-in/01-check-in-list.png)
 
 ## Dicas
 

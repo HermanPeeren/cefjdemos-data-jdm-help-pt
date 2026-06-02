@@ -23,7 +23,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![guia do módulo do painel de privacidade de módulos](../../../pt/images/modules-admin/admin-modules-privacy-dashboard/01-modules-privacy-dashboard-module-tab.png)
+![guia do módulo do painel de privacidade de módulos](../../../pt/images/modules-admin/admin-modules-privacy-dashboard/01-module-tab.png)
 
 ## Campos de Formulário
 

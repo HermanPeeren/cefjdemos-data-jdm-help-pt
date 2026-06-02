@@ -36,7 +36,7 @@ Para editar um Item de Menu:
 
 ## Captura de Tela
 
-![Alias do Item de Menu](../../../pt/images/menu-items/articles-archived-articles/01-articles-archived-articles-details-tab.png)
+![Alias do Item de Menu](../../../pt/images/menu-items/articles-archived-articles/01-details-tab.png)
 
 ## Campos do Formulário
 
@@ -47,7 +47,7 @@ Para editar um Item de Menu:
 
 ### Aba Arquivo
 
-![Menus Artigos Arquivados](../../../pt/images/menu-items/articles-archived-articles/02-articles-archived-articles-archive-tab.png)
+![Menus Artigos Arquivados](../../../pt/images/menu-items/articles-archived-articles/02-archive-tab.png)
 
 * **Ordem dos Artigos**
   * **Mais antigos primeiro** Os artigos são exibidos começando pelos mais antigos e

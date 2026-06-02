@@ -6,7 +6,7 @@
 
 Esse plugin adiciona uma barra de ferramentas de acessibilidade ao seu site com opções de acessibilidade adicionais.
 
-![Formulário de recursos adicionais de acessibilidade do sistema](../../../en/images/plugins/plugin-group-system/01-plugin-group-system-additional-accessibility-features.png)
+![Formulário de recursos adicionais de acessibilidade do sistema](../../../en/images/plugins/plugin-group-system/01-additional-accessibility-features.png)
 
 ### Sistema - Depuração
 
@@ -14,7 +14,7 @@ Esse plugin fornece informações de depuração. O relatório é exibido abaixo
 
 #### Aba do Plugin
 
-![Formulário de depuração do sistema aba do plugin](../../../en/images/plugins/plugin-group-system/02-plugin-group-system-debug-plugin-tab.png)
+![Formulário de depuração do sistema aba do plugin](../../../en/images/plugins/plugin-group-system/02-debug-plugin-tab.png)
 
 - **Grupos Permitidos** Grupos de usuários que verão as informações de depuração quando ativado.
 - **Mostrar Perfil** Determina se as informações de pontos de referência do perfil serão exibidas.
@@ -23,7 +23,7 @@ Esse plugin fornece informações de depuração. O relatório é exibido abaixo
 
 #### Aba de Idioma
 
-![Formulário de depuração do sistema aba de idioma](../../../en/images/plugins/plugin-group-system/03-plugin-group-system-debug-language-tab.png)
+![Formulário de depuração do sistema aba de idioma](../../../en/images/plugins/plugin-group-system/03-debug-language-tab.png)
 
 - **Mostrar erros ao analisar arquivos de idioma** Determina se uma lista de arquivos de idioma com erros é exibida devido à não conformidade com a especificação de arquivo de idioma do Joomla!
 - **Mostrar Arquivos de Idioma** Determina se os arquivos de idioma carregados para gerar a página serão exibidos.
@@ -34,7 +34,7 @@ Esse plugin fornece informações de depuração. O relatório é exibido abaixo
 
 #### Aba de Registro
 
-![Formulário de depuração do sistema aba de registro](../../../en/images/plugins/plugin-group-system/04-plugin-group-system-debug-logging-tab.png)
+![Formulário de depuração do sistema aba de registro](../../../en/images/plugins/plugin-group-system/04-debug-logging-tab.png)
 
 ### Sistema - Campos
 
@@ -44,7 +44,7 @@ O plugin de campos do sistema é necessário para exibir os campos personalizado
 
 Este plugin pode definir Cabeçalhos HTTP de Segurança. Por favor, consulte a documentação de Gerenciamento de Cabeçalhos HTTP para mais detalhes sobre este plugin.
 
-![Formulário de cabeçalhos http do sistema](../../../en/images/plugins/plugin-group-system/05-plugin-group-system-http-headers.png)
+![Formulário de cabeçalhos http do sistema](../../../en/images/plugins/plugin-group-system/05-http-headers.png)
 
 ### Sistema - Destaque
 
@@ -54,7 +54,7 @@ Plugin do sistema para destacar termos especificados.
 
 Este plugin procura por tarefas de plugin de trabalho para executar.
 
-![Formulário de agendador de tarefas do sistema](../../../en/images/plugins/plugin-group-system/06-plugin-group-system-job-scheduler.png)
+![Formulário de agendador de tarefas do sistema](../../../en/images/plugins/plugin-group-system/06-job-scheduler.png)
 
 - **Frequência (em minutos)** Ajuste para zero para executar em todos os carregamentos de página (para testes).
 - **Webcron** Defina como Sim para chamar como um comando CLI. Para mais informações, veja Escrevendo uma Aplicação CLI.
@@ -62,7 +62,7 @@ Este plugin procura por tarefas de plugin de trabalho para executar.
 
 ### Sistema - Estatísticas do Joomla!
 
-![Formulário de estatísticas do joomla do sistema](../../../en/images/plugins/plugin-group-system/07-plugin-group-system-joomla-statistics.png)
+![Formulário de estatísticas do joomla do sistema](../../../en/images/plugins/plugin-group-system/07-joomla-statistics.png)
 
 - **ID Único** Um identificador que permite ao projeto Joomla! contar instalações únicas do plugin. Isso é enviado juntamente com as estatísticas de volta ao servidor.
 - **Intervalo (horas)** As estatísticas serão enviadas a cada X horas. O padrão é 12.
@@ -70,7 +70,7 @@ Este plugin procura por tarefas de plugin de trabalho para executar.
 
 ### Sistema - Notificação de Atualização do Joomla!
 
-![Formulário de notificação de atualização do joomla do sistema](../../../en/images/plugins/plugin-group-system/08-plugin-group-system-joomla-update-notification.png)
+![Formulário de notificação de atualização do joomla do sistema](../../../en/images/plugins/plugin-group-system/08-joomla-update-notification.png)
 
 - **Emails de Super Usuários** Uma lista separada por vírgulas dos endereços de email que receberão os emails de notificação de atualização. Os endereços na lista DEVEM pertencer a usuários existentes do seu site que possuem o privilégio de Super Usuário. Se nenhum dos emails listados pertencer a Super Usuários, ou se for deixado em branco, todos os Super Usuários do site receberão o email de notificação de atualização.
 - **Idioma do Email** Se você escolher Automático (padrão), o email de notificação de atualização para Super Usuários será no idioma do site no momento em que o plugin for acionado. Ao selecionar um idioma aqui você está forçando os emails de notificação de atualização a serem enviados nesse idioma específico.
@@ -81,7 +81,7 @@ Fornece a capacidade de alterar o código do idioma no documento HTML gerado par
 
 ### Sistema - Filtro de Idiomas
 
-![Formulário de filtro de idiomas do sistema](../../../en/images/plugins/plugin-group-system/09-plugin-group-system-language-filter.png)
+![Formulário de filtro de idiomas do sistema](../../../en/images/plugins/plugin-group-system/09-language-filter.png)
 
 - **Seleção de Idioma para novos Visitantes** Se deve escolher o idioma padrão do site ou detectar automaticamente as configurações do navegador.
 - **Mudança Automática de Idioma** Esta opção mudará automaticamente o idioma do conteúdo usado no Frontend quando o idioma do site de um usuário for alterado.
@@ -94,7 +94,7 @@ Fornece a capacidade de alterar o código do idioma no documento HTML gerado par
 
 ### Sistema - Rotação de Logs
 
-![Formulário de rotação de logs do sistema](../../../en/images/plugins/plugin-group-system/10-plugin-group-system-log-rotation.png)
+![Formulário de rotação de logs do sistema](../../../en/images/plugins/plugin-group-system/10-log-rotation.png)
 
 - **Rotação de Logs (em dias)** Com que frequência os logs devem ser rotacionados.
 - **Máximo de Logs** O número máximo de logs antigos para manter.
@@ -107,7 +107,7 @@ O plugin de logout do sistema permite que o Joomla redirecione o usuário para a
 
 Este plugin habilita o cache de página. O cache de página permite que o servidor web salve instantâneos de páginas e os utilize ao servir páginas web. Isso melhora o desempenho do seu site e reduz a carga de trabalho do servidor. Este plugin possui as seguintes opções:
 
-![Formulário de cache de página do sistema](../../../en/images/plugins/plugin-group-system/11-plugin-group-system-page-cache.png)
+![Formulário de cache de página do sistema](../../../en/images/plugins/plugin-group-system/11-page-cache.png)
 
 - **Usar Cache do Navegador** Determina se o mecanismo para armazenar um cache de página no navegador local será usado ou não. O padrão é *Não*.
 - **Excluir Itens de Menu** Selecione quais itens de menu você deseja excluir do cache.
@@ -116,7 +116,7 @@ Este plugin habilita o cache de página. O cache de página permite que o servid
 
 Este plugin permite coletar o consentimento dos seus usuários para a política de privacidade do site e gerenciar a expiração do consentimento.
 
-![Formulário de consentimento de privacidade do sistema](../../../en/images/plugins/plugin-group-system/12-plugin-group-system-privacy-consent.png)
+![Formulário de consentimento de privacidade do sistema](../../../en/images/plugins/plugin-group-system/12-privacy-consent.png)
 
 - **Política de Privacidade Resumida** Permite que você digite um resumo da sua política de privacidade ou mantenha a existente.
 - **Tipo de Privacidade** Escolha entre Artigo e Item de Menu. Dependendo da escolha, um ou outro dos dois campos seguintes estará presente.
@@ -125,7 +125,7 @@ Este plugin permite coletar o consentimento dos seus usuários para a política 
     - *Nota:* Tenha cuidado extra com sites multilíngues. É melhor garantir que o Artigo ou Item de Menu exista como Associações em todos os idiomas.
 - **Mensagem de Redirecionamento** A mensagem que será exibida ao redirecionar Insira sua própria mensagem ou mantenha a existente.
 
-![Formulário de consentimento de privacidade do sistema aba de expiração](../../../en/images/plugins/plugin-group-system/13-plugin-group-system-privacy-consent-expiration.png)
+![Formulário de consentimento de privacidade do sistema aba de expiração](../../../en/images/plugins/plugin-group-system/13-consent-expiration.png)
 
 - **Habilitar** (Sim/Não) A expiração está desabilitada por padrão. Habilite se você quiser realizar verificações para a expiração de consentimentos de privacidade.
 - **Verificação periódica (dias)** (0 a 120 dias) 30 dias por padrão. Se a Expiração estiver habilitada, defina o número de dias para realizar a verificação.
@@ -134,7 +134,7 @@ Este plugin permite coletar o consentimento dos seus usuários para a política 
 
 ### Sistema - Redirecionamento
 
-![Formulário de redirecionamento do sistema](../../../en/images/plugins/plugin-group-system/14-plugin-group-system-redirect.png)
+![Formulário de redirecionamento do sistema](../../../en/images/plugins/plugin-group-system/14-redirect.png)
 
 - **Coletar URLs** Essa opção controla a coleta de URLs. Isso é útil para evitar carga desnecessária no banco de dados.
 - **Incluir Nome de Domínio em URLs Expirados** Salve a URL expirada como absoluta (incluindo domínio) ou relativa (excluindo domínio).
@@ -148,13 +148,13 @@ Este plugin fornece a funcionalidade *Lembrar-me*. Isso permite que o site *lemb
 
 Este plugin adiciona suporte SEF a links no documento. Funciona diretamente no HTML e não requer uma tag especial. Possui as seguintes opções:
 
-![Formulário sef do sistema](../../../en/images/plugins/plugin-group-system/15-plugin-group-system-sef.png)
+![Formulário sef do sistema](../../../en/images/plugins/plugin-group-system/15-sef.png)
 
 - **Domínio do Site** Se o seu site puder ser acessado através de mais de um domínio, insira o domínio preferido (às vezes referido como canônico) aqui. Nota: https://example.com e https://www.example.com são domínios diferentes.
 
 ### Sistema - Limpeza de Dados de Sessão
 
-![Formulário de limpeza de dados de sessão do sistema](../../../en/images/plugins/plugin-group-system/16-plugin-group-system-session-data-purge.png)
+![Formulário de limpeza de dados de sessão do sistema](../../../en/images/plugins/plugin-group-system/16-session-data-purge.png)
 
 - **Habilitar Limpeza de Dados de Sessão** Quando habilitado, este plugin tentará purgar os dados expirados com base na frequência calculada pela probabilidade e divisor.
 - **Habilitar Limpeza de Metadados de Sessão** Quando habilitado, este plugin limpará metadados opcionais de sessão do banco de dados. Note que esta operação não será executada quando o manipulador de banco de dados estiver em uso, pois esses dados são limpos como parte da operação de Limpeza de Dados de Sessão.
@@ -165,17 +165,17 @@ Este plugin adiciona suporte SEF a links no documento. Funciona diretamente no H
 
 O plugin cria um menu suspenso que consiste em links para os principais locais de uma página da web. Isso facilita para os usuários de teclado e leitores de tela pularem rapidamente para o local desejado escolhendo-o na lista de opções.
 
-![Formulário pular para navegação do sistema](../../../en/images/plugins/plugin-group-system/17-plugin-group-system-skip-to-navigation.png)
+![Formulário pular para navegação do sistema](../../../en/images/plugins/plugin-group-system/17-skip-to-navigation.png)
 
 ### Sistema - Registro de Ações do Usuário
 
-![Formulário de registro de ações do usuário do sistema](../../../en/images/plugins/plugin-group-system/18-plugin-group-system-user-actions-log.png)
+![Formulário de registro de ações do usuário do sistema](../../../en/images/plugins/plugin-group-system/18-user-actions-log.png)
 
 - **Dias para excluir registros após** Insira quantos dias os registros devem ser mantidos antes de serem excluídos. Insira 0 se você não quiser excluir os registros.
 
 ### Sistema - Registro de Usuário
 
-![Formulário de registro de usuário do sistema](../../../en/images/plugins/plugin-group-system/19-plugin-group-system-user-log.png)
+![Formulário de registro de usuário do sistema](../../../en/images/plugins/plugin-group-system/19-user-log.png)
 
 - **Registrar Nomes de Usuário** Esta opção registrará o nome de usuário utilizado quando uma autenticação falhar.
 

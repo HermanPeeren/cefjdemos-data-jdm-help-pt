@@ -34,7 +34,7 @@ Para editar um item de menu de Pesquisa existente:
 
 ## Captura de Tela
 
-![Detalhes da guia de Pesquisa Inteligente do Item de Menu](../../../pt/images/menu-items/smart-search-search/01-smart-search-search-details-tab.png)
+![Detalhes da guia de Pesquisa Inteligente do Item de Menu](../../../pt/images/menu-items/smart-search-search/01-details-tab.png)
 
 ## Campos do Formulário
 
@@ -43,7 +43,7 @@ Se *Usar Global* for selecionado para qualquer opção, o valor padrão do
 
 ### Aba Opções
 
-![Aba Opções de Pesquisa do item de menu Pesquisa Inteligente](../../../pt/images/menu-items/smart-search-search/02-smart-search-search-options-tab.png)
+![Aba Opções de Pesquisa do item de menu Pesquisa Inteligente](../../../pt/images/menu-items/smart-search-search/02-search-options-tab.png)
 
 - **Filtros de Data** Mostrar ou ocultar os filtros de data de início e término na Pesquisa Avançada.
 - **Pesquisa Avançada** Mostrar ou ocultar a Pesquisa Avançada para o elemento.
@@ -58,7 +58,7 @@ Se *Usar Global* for selecionado para qualquer opção, o valor padrão do
 
 ### Aba Avançada
 
-![Aba Avançada de Pesquisa do item de menu Pesquisa Inteligente](../../../pt/images/menu-items/smart-search-search/03-smart-search-search-advanced-tab.png)
+![Aba Avançada de Pesquisa do item de menu Pesquisa Inteligente](../../../pt/images/menu-items/smart-search-search/03-advanced-tab.png)
 
 - **Exibir Seleção** Mostrar ou ocultar o controle Exibir Nº que permite ao usuário 
   selecionar o número de itens a serem exibidos na lista.

@@ -17,7 +17,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![tela de mensagens pós-instalação](../../../pt/images/post-install-messages/post-installation-messages-for-joomla-cms/01-post-install-messages.png)
+![tela de mensagens pós-instalação](../../../pt/images/post-install-messages/post-installation-messages-for-joomla-cms/01-message-groups.png)
 
 ## Mensagens
 

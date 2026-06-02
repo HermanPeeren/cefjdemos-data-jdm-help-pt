@@ -50,7 +50,7 @@ Começando no menu do Administrador:
 
 ## Captura de Tela
 
-![Aba de plugins do plugin](../../../en/images/plugins/plugins-name-of-plugin/01-plugins-plugin-tab.png)
+![Aba de plugins do plugin](../../../en/images/plugins/plugins-name-of-plugin/01-plugin-tab.png)
 
 ## Campos do Formulário
 

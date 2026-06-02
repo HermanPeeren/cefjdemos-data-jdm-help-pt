@@ -31,11 +31,11 @@ Para editar um item de menu existente de Opções de Template de Exibição:
 
 ## Captura de Tela
 
-![Exibir guia de detalhes das Opções de Modelo](../../../pt/images/menu-items/configuration-display-template-options/01-configuration-display-template-options-details.png)
+![Exibir guia de detalhes das Opções de Modelo](../../../pt/images/menu-items/configuration-display-template-options/01-details-tab.png)
 
 ## Captura de Tela do Front End
 
-![Exibir opções de modelo no formulário de front end](../../../en/images/menu-items/configuration-display-template-options/02-configuration-display-template-options-frontend.png)
+![Exibir opções de modelo no formulário de front end](../../../en/images/menu-items/configuration-display-template-options/02-frontend.png)
 
 *Traduzido por openai.com*
 

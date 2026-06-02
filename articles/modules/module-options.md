@@ -18,7 +18,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de tela
 
-![Aba geral de opções do módulo](../../../pt/images/modules/module-options/01-module-options-general-tab.png)
+![Aba geral de opções do módulo](../../../pt/images/modules/module-options/01-general-tab.png)
 
 ## Campos do Formulário
 
@@ -46,7 +46,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
   formulário de edição do módulo e pode ser usado para restringir a visibilidade de um
   módulo de Administrador a um único idioma.
 
-![Opções de Módulo aba geral](../../../pt/images/modules/module-options/02-module-options-administrator-modules-tab.png)
+![Opções de Módulo aba geral](../../../pt/images/modules/module-options/02-administrator-modules-tab.png)
 
 ## Dicas
 

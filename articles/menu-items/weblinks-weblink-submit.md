@@ -32,7 +32,7 @@ Para editar um item de menu **Enviar um Link da Web** existente:
 
 ## Captura de Tela
 
-![Item de menu enviar um link da web](../../../pt/images/menu-items/weblinks-weblink-submit/01-weblinks-submit-a-web-link-details-tab.png)
+![Item de menu enviar um link da web](../../../pt/images/menu-items/weblinks-weblink-submit/01-details-tab.png)
 
 Todos os campos de entrada do formulário são abordados nos *Elementos Comuns*.
 

@@ -25,7 +25,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![módulos link frontend aba módulo](../../../pt/images/modules-admin/admin-modules-frontend-link/01-modules-frontend-link-module-tab.png)
+![módulos link frontend aba módulo](../../../pt/images/modules-admin/admin-modules-frontend-link/01-module-tab.png)
 
 ## Campos do Formulário
 

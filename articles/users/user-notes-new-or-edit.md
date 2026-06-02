@@ -27,7 +27,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![notas de usuários, novo ou editar](../../../pt/images/users/user-notes-new-or-edit/01-users-user-notes-new-or-edit.png)
+![notas de usuários, novo ou editar](../../../pt/images/users/user-notes-new-or-edit/01-edit-form.png)
 
 ## Campos do Formulário
 

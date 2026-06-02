@@ -25,7 +25,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![módulos de verificação de status de privacidade na aba do módulo](../../../pt/images/modules-admin/admin-modules-privacy-status-check/01-modules-privacy-status-check-module-tab.png)
+![módulos de verificação de status de privacidade na aba do módulo](../../../pt/images/modules-admin/admin-modules-privacy-status-check/01-module-tab.png)
 
 
 ## Campos do Formulário

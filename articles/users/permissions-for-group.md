@@ -20,7 +20,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![permissões de usuários para o grupo](../../../pt/images/users/permissions-for-group/01-users-permissions-for-group.png)
+![permissões de usuários para o grupo](../../../pt/images/users/permissions-for-group/01-permissions-list.png)
 
 Acima da tabela de Permissões, há itens selecionados mostrando permissões de acesso usando ícones para *Permitido*, *Não Permitido* e *Proibido*. A chave dos ícones está abaixo da tabela.
 

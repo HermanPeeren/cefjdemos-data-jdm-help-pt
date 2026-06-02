@@ -33,7 +33,7 @@ Para editar um item de menu de Feeds de Notícias Únicos existente:
 
 ## Captura de Tela
 
-![Menu Item Aba de detalhes de um único feed de notícias](../../../pt/images/menu-items/news-feeds-single-news-feed/01-news-feeds-single-news-feed-details-tab.png)
+![Menu Item Aba de detalhes de um único feed de notícias](../../../pt/images/menu-items/news-feeds-single-news-feed/01-details-tab.png)
 
 ## Campos do Formulário
 
@@ -44,7 +44,7 @@ Para editar um item de menu de Feeds de Notícias Únicos existente:
 
 ### Aba Opções de Exibição de Feed
 
-![Aba de detalhes do Item de Menu Feed de Notícias Único](../../../pt/images/menu-items/news-feeds-single-news-feed/02-news-feeds-single-news-feed-feed-display-options-tab.png)
+![Aba de detalhes do Item de Menu Feed de Notícias Único](../../../pt/images/menu-items/news-feeds-single-news-feed/02-display-options-tab.png)
 
 Além das opções Sim/Não ou Ocultar/Mostrar, estas opções permitem a configuração "Usar Global". Isso usa o valor padrão da tela Opções de Feeds de Notícias.
 

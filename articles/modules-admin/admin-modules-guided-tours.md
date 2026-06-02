@@ -24,7 +24,7 @@ Selecione **Sistema** → **Painel de Gerenciamento** → **Módulos do Administ
 
 ## Captura de tela
 
-![guia da guia de módulos de visitas guiadas](../../../pt/images/modules-admin/admin-modules-guided-tours/01-modules-guided-tours-module-tab.png)
+![guia da guia de módulos de visitas guiadas](../../../pt/images/modules-admin/admin-modules-guided-tours/01-module-tab.png)
 
 
 ## Campos do Formulário

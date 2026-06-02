@@ -26,7 +26,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![lista de todos os itens do menu](../../../pt/images/menus/menus-items/01-menus-all-menu-items-list.png)
+![lista de todos os itens do menu](../../../pt/images/menus/menus-items/01-items-list.png)
 
 ## Dicas
 

@@ -19,7 +19,7 @@ Alguns aspectos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de tela
 
-![Limpar Cache de Manutenção](../../../pt/images/maintenance/maintenance-clear-cache/01-maintenance-clear-cache.png)
+![Limpar Cache de Manutenção](../../../pt/images/maintenance/maintenance-clear-cache/01-cache-list.png)
 
 ## Cabeçalhos de Coluna
 

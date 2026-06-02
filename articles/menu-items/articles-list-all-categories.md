@@ -38,7 +38,7 @@ Para editar um Item de Menu:
 
 ## Captura de Tela
 
-![Item de Menu Artigos Listar Todas as Categorias aba de detalhes](../../../pt/images/menu-items/articles-list-all-categories/01-articles-list-all-categories-details-tab.png)
+![Item de Menu Artigos Listar Todas as Categorias aba de detalhes](../../../pt/images/menu-items/articles-list-all-categories/01-details-tab.png)
 
 ## Campos do Formulário
 
@@ -63,7 +63,7 @@ Para editar um Item de Menu:
 
 ### Aba Categorias
 
-![Lista de Artigos de Item de Menu Todas as Categorias aba de categorias](../../../pt/images/menu-items/articles-list-all-categories/02-articles-list-all-categories-categories-tab.png)
+![Lista de Artigos de Item de Menu Todas as Categorias aba de categorias](../../../pt/images/menu-items/articles-list-all-categories/02-categories-tab.png)
 
 - **Descrição da Categoria de Nível Superior** Mostrar a descrição para a categoria de nível superior.
 - **Descrição Alternativa** Insira uma descrição para substituir a descrição da categoria para o item de menu.
@@ -82,7 +82,7 @@ O formulário de layout de blog tem um layout diferente do nos Elementos Comuns 
 
 As Opções Compartilhadas se aplicam para Opções Compartilhadas em Lista, Blog e em Destaque, a menos que sejam alteradas pelas configurações do menu.
 
-![Lista de Artigos de Item de Menu Todas as Categorias aba compartilhada](../../../pt/images/menu-items/articles-list-all-categories/03-articles-list-all-categories-shared-tab.png)
+![Lista de Artigos de Item de Menu Todas as Categorias aba compartilhada](../../../pt/images/menu-items/articles-list-all-categories/03-shared-tab.png)
 
 - **Paginação** A paginação fornece links de página na parte inferior da página que permitem ao Usuário navegar por páginas adicionais. Esses links são necessários se os Artigos não couberem em uma única página.
   - *Ocultar* Links de paginação não mostrados. *Nota* Os usuários não poderão navegar para páginas adicionais.

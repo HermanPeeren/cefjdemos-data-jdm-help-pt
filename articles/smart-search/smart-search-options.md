@@ -19,7 +19,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![Opções de pesquisa inteligente na aba de pesquisa inteligente](../../../pt/images/smart-search/smart-search-options/01-smart-search-options-smart-search-tab.png)
+![Opções de pesquisa inteligente na aba de pesquisa inteligente](../../../pt/images/smart-search/smart-search-options/01-smart-search-tab.png)
 
 ## Campos do Formulário
 
@@ -48,7 +48,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ### Guia de Índice
 
-![Guia de índice das opções de pesquisa inteligente](../../../pt/images/smart-search/smart-search-options/02-smart-search-options-index-tab.png)
+![Guia de índice das opções de pesquisa inteligente](../../../pt/images/smart-search/smart-search-options/02-index-tab.png)
 
 - **Busca por Frases** Desativada para melhorar o desempenho ou ativada para melhorar a qualidade dos resultados.
 - **Tamanho do Lote do Indexador** O tamanho do lote controla quantos itens são processados por lote. Lotes grandes necessitam de muita memória, enquanto lotes pequenos requerem menos memória, mas executam mais requisições, o que tende a demorar mais.

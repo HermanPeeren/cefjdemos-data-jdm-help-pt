@@ -33,7 +33,7 @@ Para editar um Item de Menu existente:
 
 ## Captura de Tela
 
-![Alias de Item de Menu](../../../pt/images/menu-items/system-links-menu-item-alias/01-system-links-menu-item-alias-details-tab.png)
+![Alias de Item de Menu](../../../pt/images/menu-items/system-links-menu-item-alias/01-details-tab.png)
 
 Todos os campos de entrada do formulário são abordados nos *Elementos Comuns*.
 

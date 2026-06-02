@@ -19,7 +19,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de tela
 
-![Lista de Conteúdo dos Idiomas](../../../pt/images/languages/languages-content/01-languages-content.png)
+![Lista de Conteúdo dos Idiomas](../../../pt/images/languages/languages-content/01-languages-list.png)
 
 ## Cabeçalhos de Colunas
 

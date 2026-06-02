@@ -4,7 +4,7 @@
 
 Este grupo de plugins permite funções de corte, redimensionamento e rotação de imagens. Na página de Mídia, passe o cursor sobre uma miniatura, selecione o símbolo do menu (...) e depois o símbolo de edição (lápis). Isso abre a página *Editar Mídia*:
 
-![Página de edição de mídia](../../../en/images/plugins/plugin-group-media-action/01-plugin-group-media-action-media-edit-page.png)
+![Página de edição de mídia](../../../en/images/plugins/plugin-group-media-action/01-media-edit-page.png)
 
 ### Ação de Mídia - Corte
 

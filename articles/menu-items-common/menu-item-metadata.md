@@ -12,7 +12,7 @@ Todos os itens do menu possuem um layout semelhante, mas alguns dos campos do fo
 
 ## Captura de Tela
 
-![aba de metadados do item de menu](../../../pt/images/menu-items-common/menu-item-metadata/01-menu-item-metadata.png)
+![aba de metadados do item de menu](../../../pt/images/menu-items-common/menu-item-metadata/01-metadata-tab.png)
 
 ## Campos do Formulário
 

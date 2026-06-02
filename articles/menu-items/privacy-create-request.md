@@ -31,7 +31,7 @@ Para editar um item de menu Criar Solicitação existente:
 
 ## Captura de Tela
 
-![Detalhes da guia de criação de solicitação de privacidade do item de menu](../../../pt/images/menu-items/privacy-create-request/01-privacy-create-request-details-tab.png)
+![Detalhes da guia de criação de solicitação de privacidade do item de menu](../../../pt/images/menu-items/privacy-create-request/01-details-tab.png)
 
 Todos os campos de entrada do formulário são abordados em *Elementos Comuns*.
 

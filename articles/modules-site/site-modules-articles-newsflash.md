@@ -26,7 +26,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![guia do módulo de notícias de artigos](../../../pt/images/modules-site/site-modules-articles-newsflash/01-modules-articles-newsflash-module-tab.png)
+![guia do módulo de notícias de artigos](../../../pt/images/modules-site/site-modules-articles-newsflash/01-module-tab.png)
 
 ## Campos do Formulário
 

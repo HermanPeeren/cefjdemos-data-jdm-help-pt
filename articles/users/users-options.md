@@ -18,7 +18,7 @@ A página *Usuários: Opções* é usada para definir opções globais para todo
 
 ## Captura de Ecrã
 
-![opções de utilizadores tab de opções do utilizador](../../../pt/images/users/users-options/01-users-options-user-options-tab.png)
+![opções de utilizadores tab de opções do utilizador](../../../pt/images/users/users-options/01-user-options-tab.png)
 
 ## Campos do Formulário
 
@@ -55,7 +55,7 @@ A página *Usuários: Opções* é usada para definir opções globais para todo
 
 ### Aba de Opções de Domínio de Email
 
-![opções de usuários aba de dominios de email](../../../pt/images/users/users-options/02-users-options-email-domain-options-tab.png)
+![opções de usuários aba de dominios de email](../../../pt/images/users/users-options/02-email-domain-options-tab.png)
 
 - **Nome de Domínio** Insira uma lista de domínios de e-mail permitidos e não permitidos.
   Por padrão, todos os domínios são permitidos. Curingas (\*) são suportados. Por exemplo:
@@ -66,7 +66,7 @@ A página *Usuários: Opções* é usada para definir opções globais para todo
 
 ### Aba de Opções de Senha
 
-![opções de usuários aba de opções de senha](../../../pt/images/users/users-options/03-users-options-password-options-tab.png)
+![opções de usuários aba de opções de senha](../../../pt/images/users/users-options/03-password-options-tab.png)
 
 - **Contagem Máxima de Reconfiguração** O número máximo de reconfigurações de senha permitidas
   dentro do período de tempo. Zero indica sem limite.
@@ -83,7 +83,7 @@ A página *Usuários: Opções* é usada para definir opções globais para todo
 
 ### Aba de Autenticação Multifatorial
 
-![opções de usuários aba de autenticação multifatorial](../../../pt/images/users/users-options/04-users-options-multi-factor-authentication-tab.png)
+![opções de usuários aba de autenticação multifatorial](../../../pt/images/users/users-options/04-multi-factor-authentication-tab.png)
 
 - **Posições de módulo permitidas no frontend** Ao exibir a página de
   Autenticação Multifatorial no frontend, todos os módulos serão ocultados, exceto
@@ -130,7 +130,7 @@ A página *Usuários: Opções* é usada para definir opções globais para todo
 
 ### Aba de Histórico de Notas de Usuário
 
-![opções de usuários aba de histórico de notas de usuário](../../../pt/images/users/users-options/05-users-options-user-notes-history-tab.png)
+![opções de usuários aba de histórico de notas de usuário](../../../pt/images/users/users-options/05-user-notes-history-tab.png)
 
 - **Habilitar Versões** Salvar histórico de versões para Notas de Usuário.
 - **Máximo de Versões** O número máximo de versões para armazenar de uma
@@ -140,7 +140,7 @@ A página *Usuários: Opções* é usada para definir opções globais para todo
 
 ### Aba de Enviar Emails em Massa para Usuários
 
-![opções de usuários aba de enviar emails em massa para usuários](../../../pt/images/users/users-options/06-users-options-mass-mail-users-tab.png)
+![opções de usuários aba de enviar emails em massa para usuários](../../../pt/images/users/users-options/06-mass-mail-users-tab.png)
 
 - **Prefixo do Assunto** Insira texto opcional para ser inserido automaticamente
   antes do assunto do email em massa.
@@ -149,7 +149,7 @@ A página *Usuários: Opções* é usada para definir opções globais para todo
 
 ### Aba de Integração
 
-![opções de usuários aba de integração](../../../pt/images/users/users-options/07-users-options-integration-tab.png)
+![opções de usuários aba de integração](../../../pt/images/users/users-options/07-integration-tab.png)
 
 - **Habilitar Campos Personalizados** Habilitar a criação de campos personalizados.
 

@@ -8,7 +8,7 @@ Plugins de editor ajudam os usuários a inserir texto com marcação ou layouts 
 
 O editor CodeMirror é um editor de código mais adequado para código-fonte. Ele possui realce de sintaxe de código para muitas linguagens de programação. Ele pode mostrar tags desencontradas e também ajuda a manter a indentação de código consistente.
 
-![Formulário de opções do CodeMirror](../../../en/images/plugins/plugin-group-editors-txt/01-plugin-group-editor-codemirror.png)
+![Formulário de opções do CodeMirror](../../../en/images/plugins/plugin-group-editors-txt/01-editor-codemirror-plugin-tab.png)
 
 - **Numerar linhas** Exibir números de linha no editor.
 - **Dobra de Código** Permite que blocos de código sejam dobrados.
@@ -23,7 +23,7 @@ O editor CodeMirror é um editor de código mais adequado para código-fonte. El
 - **Alternar Tela Cheia** Seleciona a tecla de função a ser usada para alternar o modo de tela cheia.
 - **Usar Modificadores** Seleciona quaisquer teclas modificadoras a serem usadas com a tecla de alternância de tela cheia.
 
-![Formulário de opções avançadas do CodeMirror](../../../en/images/plugins/plugin-group-editors-txt/02-plugin-group-editor-codemirror-advanced.png)
+![Formulário de opções avançadas do CodeMirror](../../../en/images/plugins/plugin-group-editors-txt/02-codemirror-appearance-options-tab.png)
 
 - **Tema** Define as cores para o editor.
 - **Cor da Linha Ativa** A cor a ser usada para destacar a linha ativa. Será exibido com 50% de opacidade.
@@ -42,7 +42,7 @@ Este plugin carrega um editor de texto básico. Esta opção pode ser usada quan
 
 O editor TinyMCE é um editor WYSIWYG e é o editor padrão para entrada de HTML no Joomla!.
 
-![Formulário de opções do plugin TinyMCE](../../../en/images/plugins/plugin-group-editors-txt/03-plugin-group-editor-tinymce.png)
+![Formulário de opções do plugin TinyMCE](../../../en/images/plugins/plugin-group-editors-txt/03-editor-tinymce-plugin-tab.png)
 
 - **Definir guia de seleção** Selecione a funcionalidade *Conjunto 2*, *Conjunto 1* ou *Conjunto 0*. Com *Conjunto 2* selecionado, você vê o editor para uso *Público*. *Conjunto 1* selecionado é o padrão para Gestores e Registrados, *Conjunto 0* selecionado é o padrão para Administradores, Editores e Super Usuários.
 
@@ -77,7 +77,7 @@ Cada Guia tem uma longa lista de opções que não são ilustradas aqui. A lista
 
 #### Aba Avançada do TinyMCE
 
-![Formulário de Opções Avançadas do TinyMCE](../../../en/images/plugins/plugin-group-editors-txt/04-plugin-group-editor-tinymce-advanced.png)
+![Formulário de Opções Avançadas do TinyMCE](../../../en/images/plugins/plugin-group-editors-txt/04-tinymce-advanced-tab.png)
 
 - **Número de Conjuntos** Número de conjuntos que podem ser criados. Mínimo 3.
 - **Altura do HTML** A altura, em pixels, da janela pop-up do modo HTML.

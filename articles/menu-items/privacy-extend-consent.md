@@ -32,7 +32,7 @@ Para editar um item de menu Estender Consentimento existente:
 
 ## Captura de Tela
 
-![Detalhes da Guia Criar Solicitação de Item de Menu de Privacidade](../../../pt/images/menu-items/privacy-extend-consent/01-privacy-extend-consent-details-tab.png)
+![Detalhes da Guia Criar Solicitação de Item de Menu de Privacidade](../../../pt/images/menu-items/privacy-extend-consent/01-details-tab.png)
 
 Todos os campos de entrada do formulário estão cobertos nos *Elementos Comuns*.
 

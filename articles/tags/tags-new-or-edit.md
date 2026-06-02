@@ -19,7 +19,7 @@ Alguns aspectos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![editar detalhes da guia de tags](../../../pt/images/tags/tags-new-or-edit/01-tags-edit-tag-details-tab.png)
+![editar detalhes da guia de tags](../../../pt/images/tags/tags-new-or-edit/01-details-tab.png)
 
 ## Campos do Formulário
 
@@ -48,7 +48,7 @@ Alguns aspectos desta página são abordados em artigos de Ajuda separados:
 
 ### Guia de Opções
 
-![guia de edição de opções de tag](../../../pt/images/tags/tags-new-or-edit/02-tags-edit-options-tab.png)
+![guia de edição de opções de tag](../../../pt/images/tags/tags-new-or-edit/02-options-tab.png)
 
 #### Painel de Opções
 
@@ -67,7 +67,7 @@ Alguns aspectos desta página são abordados em artigos de Ajuda separados:
 
 ### Guia de Publicação
 
-![guia de edição de publicação de tag](../../../pt/images/tags/tags-new-or-edit/03-tags-edit-publishing-tab.png)
+![guia de edição de publicação de tag](../../../pt/images/tags/tags-new-or-edit/03-publishing-tab.png)
 
 #### Painel de Publicação
 

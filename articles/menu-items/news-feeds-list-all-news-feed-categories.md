@@ -35,13 +35,13 @@ Para editar um item de menu Listar Todas as Categorias de Feeds de Notícias exi
 
 ## Captura de Tela
 
-![Lista de Itens de Menu de todas as Categorias do Feed de Notícias na aba de detalhes](../../../pt/images/menu-items/news-feeds-list-all-news-feed-categories/01-news-feeds-list-all-categories-details-tab.png)
+![Lista de Itens de Menu de todas as Categorias do Feed de Notícias na aba de detalhes](../../../pt/images/menu-items/news-feeds-list-all-news-feed-categories/01-details-tab.png)
 
 ## Campos do Formulário
 
 ### Aba Categorias
 
-![Lista de Itens do Menu todas as Categorias do Feed de Notícias aba de categorias](../../../pt/images/menu-items/news-feeds-list-all-news-feed-categories/02-news-feeds-list-all-categories-tree-categories-tab.png)
+![Lista de Itens do Menu todas as Categorias do Feed de Notícias aba de categorias](../../../pt/images/menu-items/news-feeds-list-all-news-feed-categories/02-categories-tab.png)
 
 - **Descrição da Categoria de Nível Superior** Mostrar ou ocultar a descrição da categoria de nível superior. Note que essa descrição pode ser substituída para este layout inserindo uma *Descrição Alternativa*.
 - **Descrição Alternativa** Se você inserir algum texto neste campo, ele substituirá a Descrição da Categoria de Nível Superior, se houver uma. Se a opção Descrição do Nível Superior estiver configurada como *Mostrar*, esta descrição será exibida em vez da descrição normal da categoria.
@@ -52,7 +52,7 @@ Para editar um item de menu Listar Todas as Categorias de Feeds de Notícias exi
 
 ### Aba Opções de Exibição de Feed
 
-![Lista de Itens do Menu todas as Categorias do Feed de Notícias aba de categorias](../../../pt/images/menu-items/news-feeds-list-all-news-feed-categories/03-news-feeds-list-all-categories-tree-feed-display-options-tab.png)
+![Lista de Itens do Menu todas as Categorias do Feed de Notícias aba de categorias](../../../pt/images/menu-items/news-feeds-list-all-news-feed-categories/03-feed-display-options-tab.png)
 
 - **Imagem do Feed** Mostrar ou ocultar a imagem dos Feeds de Notícias.
 - **Descrição do Feed** Mostrar ou ocultar as descrições dos Feeds de Notícias.

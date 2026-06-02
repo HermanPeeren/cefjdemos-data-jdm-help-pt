@@ -22,7 +22,7 @@ Alguns elementos desta página são tratados em artigos de ajuda separados:
 
 As telas de Administrador e Modelos de Site usam o mesmo layout. A tela de Modelo de Site está ilustrada aqui.
 
-![Modelos lista de modelos de site](../../../pt/images/templates/templates-templates/01-templates-site-templates-list.png)
+![Modelos lista de modelos de site](../../../pt/images/templates/templates-templates/01-templates-list.png)
 
 ## Filtros de Lista
 

@@ -20,7 +20,7 @@ Alguns elementos desta página são cobertos em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![Banners Clientes](../../../pt/images/banners/banners-clients/01-banners-clients-list.png)
+![Banners Clientes](../../../pt/images/banners/banners-clients/01-clients-list.png)
 
 ## Cabeçalhos das Colunas
 

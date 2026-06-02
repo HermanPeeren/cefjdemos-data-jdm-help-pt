@@ -19,7 +19,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![mensagens privadas](../../../pt/images/private-messages/private-messages/01-private-messages.png)
+![mensagens privadas](../../../pt/images/private-messages/private-messages/01-messages-list.png)
 
 ## Dicas
 

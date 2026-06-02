@@ -18,7 +18,7 @@ Alguns elementos desta página são abordados em artigos de Ajuda separados:
 
 ## Captura de Tela
 
-![opções de links da web](../../../pt/images/weblinks/weblinks-options/01-weblinks-options-web-link-tab.png)
+![opções de links da web](../../../pt/images/weblinks/weblinks-options/01-web-link-tab.png)
 
 ### Guia de Link da Web
 

@@ -23,7 +23,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de tela
 
-![módulo de usuários logados guia do módulo](../../../pt/images/modules-admin/admin-modules-logged-in-users/01-modules-logged-in-users-module-tab.png)
+![módulo de usuários logados guia do módulo](../../../pt/images/modules-admin/admin-modules-logged-in-users/01-module-tab.png)
 
 ## Campos do Formulário
 

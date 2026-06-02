@@ -24,7 +24,7 @@ Alguns elementos desta página são abordados em artigos de ajuda separados:
 
 ## Captura de Tela
 
-![lista de notas de usuários](../../../pt/images/users/user-notes/01-users-user-notes-list.png)
+![lista de notas de usuários](../../../pt/images/users/user-notes/01-notes-list.png)
 
 ## Dicas
 
