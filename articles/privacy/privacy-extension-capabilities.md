@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:Privacy:_Extension_Capabilities / Display title: Privacidade: Capacidades de Extensão -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:Privacy:_Extension_Capabilities",
+  "title": "Privacidade: Capacidades de Extensão ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

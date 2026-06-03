@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:User_Actions_Log:_Options / Display title: Log de Ações do Usuário: Opções -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:User_Actions_Log:_Options",
+  "title": "Log de Ações do Usuário: Opções ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:Site_Modules:_Custom / Display title: Módulos: Personalizado  -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:Site_Modules:_Custom",
+  "title": "Módulos: Personalizado  ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

@@ -1,4 +1,11 @@
-<!-- Filename: Help5.x:Site_Modules:_Articles / Display title: Módulos: Artigos -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help5.x:Site_Modules:_Articles",
+  "title": "Módulos: Artigos ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

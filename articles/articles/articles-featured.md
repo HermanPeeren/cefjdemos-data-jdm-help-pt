@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:Articles:_Featured / Display title: Artigos: Destaque  -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:Articles:_Featured",
+  "title": "Artigos: Destaque  ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

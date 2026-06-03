@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:Menu_Item:_Compact_List_of_Tagged_Items / Display title: Lista Compacta de Itens Marcados  -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:Menu_Item:_Compact_List_of_Tagged_Items",
+  "title": "Lista Compacta de Itens Marcados  ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

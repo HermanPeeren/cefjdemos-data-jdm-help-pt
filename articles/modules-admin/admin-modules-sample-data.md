@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:Admin_Modules:_Sample_Data / Display title: Módulos: Exemplos de Dados -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:Admin_Modules:_Sample_Data",
+  "title": "Módulos: Exemplos de Dados ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

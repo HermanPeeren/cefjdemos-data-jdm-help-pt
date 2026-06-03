@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:Site_Modules:_Tags_-_Similar / Display title: Módulos: Tags - Similar  -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:Site_Modules:_Tags_-_Similar",
+  "title": "Módulos: Tags - Similar  ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

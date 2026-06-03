@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:Glossary / Display title: Glossário -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:Glossary",
+  "title": "Glossário ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 O Glossário do Joomla! é útil para explicar os termos comuns usados nos tutoriais, telas de ajuda e documentação avançada do Joomla!.
 ## Lista de Controle de Acesso

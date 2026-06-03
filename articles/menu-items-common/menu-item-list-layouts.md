@@ -1,4 +1,11 @@
-<!-- Filename: Help6.x:Menu_Item_List_Layouts / Display title: Layouts de Lista de Itens do Menu -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help6.x:Menu_Item_List_Layouts",
+  "title": "Layouts de Lista de Itens do Menu ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

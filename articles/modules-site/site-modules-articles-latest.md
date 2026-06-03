@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:Site_Modules:_Articles_-_Latest / Display title: Módulos: Artigos - Mais Recentes -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:Site_Modules:_Articles_-_Latest",
+  "title": "Módulos: Artigos - Mais Recentes ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

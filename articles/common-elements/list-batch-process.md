@@ -1,4 +1,11 @@
-<!-- Filename: Help6.x:List_Batch_Process / Display title: Lista de Processamento em Lote  -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help6.x:List_Batch_Process",
+  "title": "Lista de Processamento em Lote  ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Finalidade
 

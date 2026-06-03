@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:Site_Modules:_Articles_-_Newsflash / Display title: Módulos: Artigos - Flash de Notícias   -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:Site_Modules:_Articles_-_Newsflash",
+  "title": "Módulos: Artigos - Flash de Notícias   ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

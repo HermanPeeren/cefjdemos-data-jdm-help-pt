@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:Languages:_Content / Display title: Línguas: Conteúdo -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:Languages:_Content",
+  "title": "Línguas: Conteúdo ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

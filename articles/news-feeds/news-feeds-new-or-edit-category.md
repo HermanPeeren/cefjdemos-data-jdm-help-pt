@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:News_Feeds:_Edit_Category / Display title: Feeds de Notícias: Editar Categoria   -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:News_Feeds:_Edit_Category",
+  "title": "Feeds de Notícias: Editar Categoria   ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

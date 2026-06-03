@@ -1,4 +1,11 @@
-<!-- Filename: Help6.x:Modules_Module_Tab / Display title: Módulos: Aba de Módulos -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help6.x:Modules_Module_Tab",
+  "title": "Módulos: Aba de Módulos ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

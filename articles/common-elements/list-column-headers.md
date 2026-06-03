@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:List_Column_Headers / Display title: Listar Cabeçalhos de Coluna  -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:List_Column_Headers",
+  "title": "Listar Cabeçalhos de Coluna  ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Finalidade
 

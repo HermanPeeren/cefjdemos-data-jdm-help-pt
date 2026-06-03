@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:Admin_Modules:_Logged-in_Users / Display title: Módulos: Usuários Conectados  -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:Admin_Modules:_Logged-in_Users",
+  "title": "Módulos: Usuários Conectados  ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

@@ -1,4 +1,11 @@
-<!-- Filename: Help5.x:Articles:_Edit_Category / Display title: Artigos: Editar Categoria -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help5.x:Articles:_Edit_Category",
+  "title": "Artigos: Editar Categoria ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:Weblinks:_Options / Display title: Opções de Links na Web  -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:Weblinks:_Options",
+  "title": "Opções de Links na Web  ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

@@ -1,4 +1,11 @@
-<!-- Filename: Chunk4x:Extensions_Plugin_Manager_Edit_Fields_Group / Display title: Grupo Fields  -->
+<!--
+{
+  "source": "https://docs.joomla.org/Chunk4x:Extensions_Plugin_Manager_Edit_Fields_Group",
+  "title": "Grupo Fields  ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição do Grupo
 

@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:Site_Modules:_Tags_-_Popular / Display title: Módulos: Tags - Popular  -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:Site_Modules:_Tags_-_Popular",
+  "title": "Módulos: Tags - Popular  ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

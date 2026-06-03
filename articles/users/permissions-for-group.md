@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:Permissions_for_Group / Display title: Permissões para o Grupo -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:Permissions_for_Group",
+  "title": "Permissões para o Grupo ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

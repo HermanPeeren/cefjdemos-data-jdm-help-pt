@@ -1,4 +1,11 @@
-<!-- Filename: Help5.x:Contacts:_Edit / Display title: Contatos: Editar   -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help5.x:Contacts:_Edit",
+  "title": "Contatos: Editar   ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

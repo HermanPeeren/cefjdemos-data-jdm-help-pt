@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:News_Feeds / Display title: Fluxos de Notícias -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:News_Feeds",
+  "title": "Fluxos de Notícias ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

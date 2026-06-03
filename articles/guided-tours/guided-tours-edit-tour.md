@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:Guided_Tours:_New_or_Edit_Tour / Display title: Passeios Guiados: Editar Passeio -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:Guided_Tours:_New_or_Edit_Tour",
+  "title": "Passeios Guiados: Editar Passeio ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

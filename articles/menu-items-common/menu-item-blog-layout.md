@@ -1,4 +1,11 @@
-<!-- Filename: Help6.x:Menu_Item_Blog_Layout / Display title: Layout de Blog do Item de Menu -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help6.x:Menu_Item_Blog_Layout",
+  "title": "Layout de Blog do Item de Menu ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

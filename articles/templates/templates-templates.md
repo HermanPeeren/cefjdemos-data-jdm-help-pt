@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:Templates:_Templates / Display title: Modelos: Modelos -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:Templates:_Templates",
+  "title": "Modelos: Modelos ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

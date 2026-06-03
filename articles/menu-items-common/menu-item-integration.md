@@ -1,4 +1,11 @@
-<!-- Filename: Help6.x:Menu_Item_Integration / Display title: Integração de Itens do Menu -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help6.x:Menu_Item_Integration",
+  "title": "Integração de Itens do Menu ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

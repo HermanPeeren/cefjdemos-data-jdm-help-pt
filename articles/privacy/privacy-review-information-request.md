@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:Privacy:_Review_Information_Request / Display title: Privacidade: Revisão de Solicitação de Informação -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:Privacy:_Review_Information_Request",
+  "title": "Privacidade: Revisão de Solicitação de Informação ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

@@ -1,4 +1,11 @@
-<!-- Filename: Help5.x:Contacts:_Edit_Category / Display title: Contatos: Editar Categoria  -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help5.x:Contacts:_Edit_Category",
+  "title": "Contatos: Editar Categoria  ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

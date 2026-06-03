@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:Extensions_Module_Manager_Weblinks / Display title: Módulos: Links da Web -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:Extensions_Module_Manager_Weblinks",
+  "title": "Módulos: Links da Web ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

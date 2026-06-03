@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:News_Feeds:_Edit / Display title: Feeds de Notícias: Editar -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:News_Feeds:_Edit",
+  "title": "Feeds de Notícias: Editar ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

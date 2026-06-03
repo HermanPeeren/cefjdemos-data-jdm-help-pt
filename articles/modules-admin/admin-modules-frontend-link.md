@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:Admin_Modules:_Frontend_Link / Display title: Módulos: Link do Frontend -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:Admin_Modules:_Frontend_Link",
+  "title": "Módulos: Link do Frontend ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:Site_Modules:_Latest_Users / Display title: Módulos: Usuários Mais Recentes -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:Site_Modules:_Latest_Users",
+  "title": "Módulos: Usuários Mais Recentes ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

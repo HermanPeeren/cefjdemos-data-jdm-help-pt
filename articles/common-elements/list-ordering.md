@@ -1,4 +1,11 @@
-<!-- Filename: Help6.x:List_Ordering / Display title: Ordenação de Lista  -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help6.x:List_Ordering",
+  "title": "Ordenação de Lista  ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Quando a Ordem Importa
 

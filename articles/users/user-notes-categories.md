@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:User_Notes:_Categories / Display title: Notas do Usuário: Categorias  -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:User_Notes:_Categories",
+  "title": "Notas do Usuário: Categorias  ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:Menu_Item:_Category_Blog / Display title: Blog de Categoria  -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:Menu_Item:_Category_Blog",
+  "title": "Blog de Categoria  ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

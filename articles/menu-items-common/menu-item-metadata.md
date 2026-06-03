@@ -1,4 +1,11 @@
-<!-- Filename: Help6.x:Menu_Item_Metadata / Display title: Metadados do Item de Menu   -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help6.x:Menu_Item_Metadata",
+  "title": "Metadados do Item de Menu   ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

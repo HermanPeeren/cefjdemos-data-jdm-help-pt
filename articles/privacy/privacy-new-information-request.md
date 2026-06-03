@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:Privacy:_New_Information_Request / Display title: Privacidade: Novo Pedido de Informação -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:Privacy:_New_Information_Request",
+  "title": "Privacidade: Novo Pedido de Informação ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

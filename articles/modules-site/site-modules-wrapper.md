@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:Site_Modules:_Wrapper / Display title: Módulos: Envoltório -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:Site_Modules:_Wrapper",
+  "title": "Módulos: Envoltório ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

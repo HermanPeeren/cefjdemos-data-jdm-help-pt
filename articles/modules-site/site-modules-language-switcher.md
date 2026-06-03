@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:Site_Modules:_Language_Switcher / Display title: Módulos: Troca de Idioma -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:Site_Modules:_Language_Switcher",
+  "title": "Módulos: Troca de Idioma ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 

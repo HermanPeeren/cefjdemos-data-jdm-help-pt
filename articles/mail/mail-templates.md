@@ -1,4 +1,11 @@
-<!-- Filename: Help4.x:Mail_Templates / Display title: Modelos de Email -->
+<!--
+{
+  "source": "https://docs.joomla.org/Help4.x:Mail_Templates",
+  "title": "Modelos de Email ",
+  "description": "", 
+  "author": ""
+}
+-->
 
 ## Descrição
 
