@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help4.x:Admin_Modules:_Post_Installation_Messages",
-  "title": "Módulos: Mensagens Pós-Instalação  ",
+  "title": "Módulos: Mensagens Pós-Instalação ",
   "description": "", 
   "author": ""
 }

@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help4.x:Site_Modules:_Who%27s_Online",
-  "title": "Módulos: Quem está Online  ",
+  "title": "Módulos: Quem está Online ",
   "description": "", 
   "author": ""
 }

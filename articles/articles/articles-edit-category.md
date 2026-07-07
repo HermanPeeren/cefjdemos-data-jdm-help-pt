@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help5.x:Articles:_Edit_Category",
-  "title": "Artigos: Editar Categoria ",
+  "title": "Artigos: Editar Categoria",
   "description": "", 
   "author": ""
 }

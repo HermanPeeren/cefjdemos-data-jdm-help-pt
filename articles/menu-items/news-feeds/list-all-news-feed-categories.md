@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help4.x:Menu_Item:_List_All_News_Feed_Categories",
-  "title": "Listar Todas as Categorias do Feed de Notícias ",
+  "title": "Listar Todas as Categorias do Feed de Notícias",
   "description": "", 
   "author": ""
 }

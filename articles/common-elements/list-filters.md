@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help6.x:List_Filters",
-  "title": "Filtros de Lista ",
+  "title": "Filtros de Lista",
   "description": "", 
   "author": ""
 }

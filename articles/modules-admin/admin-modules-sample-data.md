@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help4.x:Admin_Modules:_Sample_Data",
-  "title": "Módulos: Exemplos de Dados ",
+  "title": "Módulos: Exemplos de Dados",
   "description": "", 
   "author": ""
 }

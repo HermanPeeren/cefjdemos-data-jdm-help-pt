@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help4.x:Extensions_Module_Manager_Weblinks",
-  "title": "Módulos: Links da Web ",
+  "title": "Módulos: Links da Web",
   "description": "", 
   "author": ""
 }

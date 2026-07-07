@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help6.x:Menu_Item_Category",
-  "title": "Categoria do Item do Menu ",
+  "title": "Categoria do Item do Menu",
   "description": "", 
   "author": ""
 }

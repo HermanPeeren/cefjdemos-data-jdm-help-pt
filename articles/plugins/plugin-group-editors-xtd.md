@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Chunk4x:Extensions_Plugin_Manager_Edit_Button_Group",
-  "title": "Grupo de Botões Editors Xtd ",
+  "title": "Grupo de Botões Editors Xtd",
   "description": "", 
   "author": ""
 }

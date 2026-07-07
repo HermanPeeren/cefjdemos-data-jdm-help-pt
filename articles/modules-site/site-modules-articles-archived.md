@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help4.x:Site_Modules:_Articles_-_Archived",
-  "title": "Módulos: Artigos - Arquivado ",
+  "title": "Módulos: Artigos - Arquivado",
   "description": "", 
   "author": ""
 }

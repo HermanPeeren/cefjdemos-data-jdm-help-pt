@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help4.x:Articles:_Categories",
-  "title": "Artigos: Categorias  ",
+  "title": "Artigos: Categorias ",
   "description": "", 
   "author": ""
 }

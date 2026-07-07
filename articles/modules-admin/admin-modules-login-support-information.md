@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help4.x:Admin_Modules:_Login_Support_Information",
-  "title": "Módulos: Informações de Suporte ao Login  ",
+  "title": "Módulos: Informações de Suporte ao Login ",
   "description": "", 
   "author": ""
 }

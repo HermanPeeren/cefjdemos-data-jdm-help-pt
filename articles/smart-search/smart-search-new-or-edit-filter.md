@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help4.x:Smart_Search:_New_or_Edit_Filter",
-  "title": "Pesquisa Inteligente: Novo ou Editar Filtro  ",
+  "title": "Pesquisa Inteligente: Novo ou Editar Filtro ",
   "description": "", 
   "author": ""
 }

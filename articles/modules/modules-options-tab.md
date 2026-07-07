@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help6.x:Modules_Options_Tab",
-  "title": "Módulos: Aba de Opções ",
+  "title": "Módulos: Aba de Opções",
   "description": "", 
   "author": ""
 }

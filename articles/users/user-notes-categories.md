@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help4.x:User_Notes:_Categories",
-  "title": "Notas do Usuário: Categorias  ",
+  "title": "Notas do Usuário: Categorias ",
   "description": "", 
   "author": ""
 }

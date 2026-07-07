@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help4.x:Permissions_for_Group",
-  "title": "Permissões para o Grupo ",
+  "title": "Permissões para o Grupo",
   "description": "", 
   "author": ""
 }

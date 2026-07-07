@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help6.x:Menu_Item_Page_Display",
-  "title": "Exibição de Página do Item de Menu ",
+  "title": "Exibição de Página do Item de Menu",
   "description": "", 
   "author": ""
 }

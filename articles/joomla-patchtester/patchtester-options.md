@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help4.x:Components_Patch_Tester_Options",
-  "title": "Opções do Testador de Patch  ",
+  "title": "Opções do Testador de Patch ",
   "description": "", 
   "author": ""
 }

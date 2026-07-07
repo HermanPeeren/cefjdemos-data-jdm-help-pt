@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help4.x:Privacy:_New_Information_Request",
-  "title": "Privacidade: Novo Pedido de Informação ",
+  "title": "Privacidade: Novo Pedido de Informação",
   "description": "", 
   "author": ""
 }

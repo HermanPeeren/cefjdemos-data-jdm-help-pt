@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help6.x:Menu_Item_Module_Assignment",
-  "title": "Atribuição de Módulo de Item de Menu  ",
+  "title": "Atribuição de Módulo de Item de Menu ",
   "description": "", 
   "author": ""
 }

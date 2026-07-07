@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help4.x:Languages:_Content",
-  "title": "Línguas: Conteúdo ",
+  "title": "Línguas: Conteúdo",
   "description": "", 
   "author": ""
 }

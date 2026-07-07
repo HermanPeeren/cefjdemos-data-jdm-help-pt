@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help4.x:Weblinks:_Options",
-  "title": "Opções de Links na Web  ",
+  "title": "Opções de Links na Web ",
   "description": "", 
   "author": ""
 }

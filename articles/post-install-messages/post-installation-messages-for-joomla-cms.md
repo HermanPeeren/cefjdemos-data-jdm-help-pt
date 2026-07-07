@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help4.x:Post-installation_Messages_for_Joomla_CMS",
-  "title": "Mensagens pós-instalação para Joomla CMS  ",
+  "title": "Mensagens pós-instalação para Joomla CMS ",
   "description": "", 
   "author": ""
 }

@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help4.x:List_Column_Headers",
-  "title": "Listar Cabeçalhos de Coluna  ",
+  "title": "Listar Cabeçalhos de Coluna ",
   "description": "", 
   "author": ""
 }

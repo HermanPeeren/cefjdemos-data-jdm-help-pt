@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help6.x:Menu_Item_Blog_Layout",
-  "title": "Layout de Blog do Item de Menu ",
+  "title": "Layout de Blog do Item de Menu",
   "description": "", 
   "author": ""
 }

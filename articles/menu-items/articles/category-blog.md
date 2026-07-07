@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help4.x:Menu_Item:_Category_Blog",
-  "title": "Blog de Categoria  ",
+  "title": "Blog de Categoria ",
   "description": "", 
   "author": ""
 }

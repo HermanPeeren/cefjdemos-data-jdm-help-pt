@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help4.x:Menu_Item:_Edit_User_Profile",
-  "title": "Editar Perfil do Usuário  ",
+  "title": "Editar Perfil do Usuário ",
   "description": "", 
   "author": ""
 }

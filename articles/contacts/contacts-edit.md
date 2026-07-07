@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help5.x:Contacts:_Edit",
-  "title": "Contatos: Editar   ",
+  "title": "Contatos: Editar  ",
   "description": "", 
   "author": ""
 }

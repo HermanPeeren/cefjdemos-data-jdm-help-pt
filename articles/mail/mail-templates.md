@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help4.x:Mail_Templates",
-  "title": "Modelos de Email ",
+  "title": "Modelos de Email",
   "description": "", 
   "author": ""
 }

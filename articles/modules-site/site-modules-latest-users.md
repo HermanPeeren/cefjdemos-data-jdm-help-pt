@@ -1,7 +1,7 @@
 <!--
 {
   "source": "https://docs.joomla.org/Help4.x:Site_Modules:_Latest_Users",
-  "title": "Módulos: Usuários Mais Recentes ",
+  "title": "Módulos: Usuários Mais Recentes",
   "description": "", 
   "author": ""
 }
