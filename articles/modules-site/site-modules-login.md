@@ -55,6 +55,8 @@ Alguns elementos desta página estão cobertos em artigos de ajuda separados:
   menu popup. Se nenhum item de menu for selecionado, os usuários permanecerão na mesma
   página após o logout.
 - **Página de Registro** Selecione ou crie uma página para registro.
+- **Link para redefinir a palavra-passe** Mostrar ou ocultar o link para redefinir a palavra-passe (novo na versão 6.2).
+- **Link para recuperar o nome de utilizador** Mostrar ou ocultar o link para recuperar o nome de utilizador (novo na versão 6.2).
 - **Saudação** Mostrar ou ocultar o texto simples de saudação.
 - **Nome/Usuário** Exibe o nome ou nome de usuário após o login.
 - **Link do Perfil** Mostrar ou ocultar um link para o perfil do usuário.
