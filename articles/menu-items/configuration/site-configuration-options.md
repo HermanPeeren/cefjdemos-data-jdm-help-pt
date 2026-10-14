@@ -40,7 +40,7 @@ Para editar um item de menu *Opções de Configuração do Site* existente, sele
 
 ## Captura de Tela do Front End
 
-![Formulário de opções de configuração do site no front end](../../../../en/images/menu-items/configuration/site-configuration-options/02-site-configuration-options-frontend.png)
+![Formulário de opções de configuração do site no front end](../../../../pt/images/menu-items/configuration/site-configuration-options/02-site-configuration-options-frontend.png)
 
 *Traduzido por openai.com*
 

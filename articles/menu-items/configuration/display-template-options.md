@@ -42,7 +42,6 @@ Para editar um item de menu existente de Opções de Template de Exibição:
 
 ## Captura de Tela do Front End
 
-![Exibir opções de modelo no formulário de front end](../../../../en/images/menu-items/configuration/display-template-options/02-frontend.png)
+![Exibir opções de modelo no formulário de front end](../../../../pt/images/menu-items/configuration/display-template-options/02-frontend.png)
 
 *Traduzido por openai.com*
-
