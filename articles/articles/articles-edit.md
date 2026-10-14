@@ -94,6 +94,8 @@ Painel Inicial.
 permissões de Administrador. Ela permite a exibição de imagens e links em artigos usando
 layouts padronizados.
 
+![Aba de Imagens e Links](../../../pt/images/articles/articles-edit/02-images-and-links-tab.png)
+
 #### Imagem de Introdução
 
 - **Imagem de Introdução** Clique no botão Selecionar para escolher uma imagem a ser
@@ -150,6 +152,8 @@ layouts padronizados.
 **Nota**: Esta aba pode ser escondida por um usuário com permissões de Administrador em
 Artigo: Opções. É um conjunto de opções usadas para controlar como este
 artigo aparecerá no Frontend.
+
+![Aba de Opções](../../../pt/images/articles/articles-edit/03-options-tab.png)
 
 #### Layout
 
@@ -219,10 +223,14 @@ Esta seção mostra os campos personalizados que estão definidos para este arti
 são campos que não estão atribuídos a um Grupo de Campos. Cada Grupo de Campos, se definido,
 aparecerá como uma aba separada.
 
+![Aba de Campos](../../../pt/images/articles/articles-edit/04-fields-tab.png)
+
 ### Aba Configurar Tela de Edição
 
 **Nota:** Isto pode ser escondido por um usuário com permissões de Administrador em
 Artigo: Opções.
+
+![Aba Configurar Tela de Edição](../../../pt/images/articles/articles-edit/05-configure-edit-screen-tab.png)
 
 - **Opções de Publicação** Se Ocultar, a aba Opções de Publicação
   não aparecerá no Backend. Isso significa que os usuários do Backend não
